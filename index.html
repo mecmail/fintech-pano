@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinPulse TR & Global — Canlı Fintech İstihbarat Panosu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .scrollbar-thin::-webkit-scrollbar { height: 6px; width: 6px; }
+    .scrollbar-thin::-webkit-scrollbar-track { background: #f1f5f9; }
+    .scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .card-hover { transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08); border-color: #93c5fd; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shrink-0 shadow-md">
+          <i data-lucide="activity" class="w-5 h-5 text-white"></i>
+        </div>
+        <div class="truncate">
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">FinPulse İstihbarat Panosu</h1>
+            <span class="hidden sm:inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Canlı · 15 Ara 2026
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 hidden sm:block truncate">Yurt İçi &amp; Global Fintech, Ödeme Sistemleri, AI, İlanlar, Eğitimler ve Lider Görüşleri</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-saved-only" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Kaydedilenler</span>
+          <span id="saved-count-badge" class="px-1.5 py-0.2 rounded-full bg-slate-700 text-[11px]">0</span>
+        </button>
+        <button id="btn-open-email-modal" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white shadow-sm transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+          <span>Bülten &amp; Alıcılar</span>
+          <span id="recipient-count-badge" class="px-1.5 py-0.2 rounded-full bg-blue-700 text-[11px]">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- KPI Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+          <span>Görüntülenen Kayıt</span>
+          <i data-lucide="newspaper" class="w-4 h-4 text-blue-600"></i>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="kpi-total" class="text-2xl font-bold text-slate-900">0</span>
+          <span id="kpi-today-sub" class="text-xs text-emerald-600 font-medium">0 bugün</span>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+          <span>Yurt İçi / Yurt Dışı</span>
+          <i data-lucide="globe" class="w-4 h-4 text-indigo-600"></i>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="kpi-region-split" class="text-2xl font-bold text-slate-900">0 / 0</span>
+          <span class="text-xs text-slate-500">TR / Global</span>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+          <span>AI &amp; Ödeme Odağı</span>
+          <i data-lucide="cpu" class="w-4 h-4 text-violet-600"></i>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="kpi-ai-pay" class="text-2xl font-bold text-slate-900">0</span>
+          <span class="text-xs text-slate-500">aktif başlık</span>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+          <span>Günlük Bülten Alıcısı</span>
+          <i data-lucide="send" class="w-4 h-4 text-emerald-600"></i>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="kpi-recipients" class="text-2xl font-bold text-slate-900">1</span>
+          <span class="text-xs text-emerald-600 font-medium truncate">Günlük aktif</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter & Search Bar -->
+    <section class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <!-- Search -->
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input id="search-input" type="text" placeholder="Haber, banka, fintech, AI, iş ilanı, eğitim veya lider ara..." class="w-full pl-10 pr-9 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition" />
+          <button id="btn-clear-search" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Daily & Region Filters -->
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Daily Date Filter -->
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200" role="group" aria-label="Günlük filtre">
+            <button type="button" data-date="today" class="date-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">Bugün</button>
+            <button type="button" data-date="7d" class="date-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">Son 7 Gün</button>
+            <button type="button" data-date="30d" class="date-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">Son 30 Gün</button>
+            <button type="button" data-date="all" class="date-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">Tümü</button>
+          </div>
+
+          <!-- Region Filter -->
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200" role="group" aria-label="Bölge filtre">
+            <button type="button" data-region="all" class="region-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">Tümü</button>
+            <button type="button" data-region="TR" class="region-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">🇹🇷 Yurt İçi</button>
+            <button type="button" data-region="Global" class="region-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition">🌍 Yurt Dışı</button>
+          </div>
+
+          <button id="btn-reset-filters" type="button" class="px-3 py-2 rounded-xl text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200 transition">
+            Sıfırla
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Chips -->
+      <div id="category-chips" class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-thin">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Main Grid: Feed + Right Sidebar (Charts & Quick Mailer) -->
+    <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+
+      <!-- Left/Center: Live Feed (8 cols) -->
+      <section class="xl:col-span-8 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500 flex items-center gap-2">
+            <i data-lucide="layers" class="w-4 h-4 text-blue-600"></i>
+            <span id="feed-heading">Canlı Akış</span>
+          </h2>
+          <div class="flex items-center gap-2 text-xs text-slate-500">
+            <span>Sıralama:</span>
+            <select id="sort-select" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="newest">En Yeni</option>
+              <option value="oldest">En Eski</option>
+              <option value="tr-first">Önce Yurt İçi</option>
+              <option value="global-first">Önce Yurt Dışı</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Cards populated by JS -->
+        </div>
+
+        <div id="empty-state" class="hidden bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center space-y-3">
+          <div class="w-12 h-12 rounded-full bg-slate-100 mx-auto flex items-center justify-center text-slate-400">
+            <i data-lucide="inbox" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-semibold text-slate-800">Seçili filtrelere uygun kayıt bulunamadı</h3>
+          <p class="text-xs text-slate-500 max-w-md mx-auto">Günlük tarih filtresini "Son 30 Gün" veya "Tümü" olarak genişletebilir ya da arama terimini temizleyebilirsiniz.</p>
+          <button id="btn-empty-reset" type="button" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition">Filtreleri Sıfırla</button>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Analytics & Email Distribution (4 cols) -->
+      <aside class="xl:col-span-4 space-y-6">
+
+        <!-- Email Distribution Card -->
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900 flex items-center gap-2">
+                <i data-lucide="mail-check" class="w-4 h-4 text-blue-600"></i>
+                Günlük E-posta Dağıtımı
+              </h3>
+              <p class="text-xs text-slate-500 mt-0.5">Yeni adres ekleyin, günlük özeti tek tıkla gönderin.</p>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Aktif</span>
+          </div>
+
+          <!-- Add Email Form -->
+          <form id="add-email-form" class="flex gap-2">
+            <input id="new-email-input" type="email" required placeholder="yeni.adres@ornek.com" class="flex-1 min-w-0 px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white" />
+            <button type="submit" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shrink-0 transition flex items-center gap-1">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+              Ekle
+            </button>
+          </form>
+
+          <!-- Recipients List -->
+          <div id="recipients-list" class="space-y-2 max-h-48 overflow-y-auto scrollbar-thin pr-1">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2">
+            <button id="btn-copy-digest" type="button" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition flex items-center justify-center gap-1.5">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              Özeti Kopyala
+            </button>
+            <button id="btn-open-gmail" type="button" class="px-3 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-semibold transition flex items-center justify-center gap-1.5">
+              <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+              Gmail'de Aç
+            </button>
+            <button id="btn-send-mailto" type="button" class="col-span-2 px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition flex items-center justify-center gap-1.5">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              E-posta Gönder
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Distribution Chart -->
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900">Kategori Dağılımı</h3>
+            <span class="text-[11px] text-slate-400 font-medium">Dinamik Filtre</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="categoryChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Region Distribution Chart -->
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900">Yurt İçi / Yurt Dışı Dengesi</h3>
+            <span class="text-[11px] text-slate-400 font-medium">Kaynak Bazlı</span>
+          </div>
+          <div class="relative h-52">
+            <canvas id="regionChart"></canvas>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- Item Detail Modal -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="p-5 sm:p-6 border-b border-slate-100 flex items-start justify-between gap-4">
+        <div class="space-y-1.5">
+          <div id="modal-badges" class="flex flex-wrap items-center gap-2"></div>
+          <h2 id="modal-title" class="text-lg sm:text-xl font-bold text-slate-900 leading-snug"></h2>
+        </div>
+        <button id="btn-close-detail" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 sm:p-6 space-y-4">
+        <p id="modal-summary" class="text-sm text-slate-700 leading-relaxed"></p>
+        <div id="modal-highlights" class="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-2"></div>
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+          <div class="text-xs text-slate-500">
+            Kaynak: <span id="modal-source" class="font-semibold text-slate-700"></span> · <span id="modal-date"></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="modal-bookmark-btn" type="button" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition flex items-center gap-1.5">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              <span>Kaydet</span>
+            </button>
+            <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition inline-flex items-center gap-1.5">
+              <span>Kaynağa Git</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Email Digest Preview Modal -->
+  <div id="email-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="p-5 sm:p-6 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Günlük Fintech Bülteni Önizleme</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Seçili filtrelere göre otomatik derlenen e-posta metni</p>
+        </div>
+        <button id="btn-close-email-modal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 sm:p-6 space-y-4">
+        <div class="text-xs text-slate-600 bg-blue-50 border border-blue-200 rounded-xl p-3">
+          <span class="font-semibold text-blue-900">Aktif Alıcılar:</span>
+          <span id="modal-recipients-text" class="ml-1"></span>
+        </div>
+        <textarea id="digest-preview-text" rows="12" class="w-full p-3.5 text-xs font-mono bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500" readonly></textarea>
+        <div class="flex flex-wrap justify-end gap-2">
+          <button id="btn-modal-copy" type="button" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Metni Kopyala
+          </button>
+          <button id="btn-modal-gmail" type="button" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+            Gmail'de Aç
+          </button>
+          <button id="btn-modal-mailto" type="button" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+            E-posta İstemcisinde Aç
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-50 space-y-2 pointer-events-none"></div>
+
+  <script>
+    const ANCHOR_DATE = '2026-12-15';
+
+    const CATEGORIES = [
+      { id: 'all', label: 'Tümü', icon: 'layout-grid' },
+      { id: 'Ödeme Sistemleri', label: 'Ödeme Sistemleri', icon: 'credit-card' },
+      { id: 'AI ve Fintech', label: 'AI ve Fintech', icon: 'sparkles' },
+      { id: 'Fintech Teknolojileri', label: 'Fintech Teknolojileri', icon: 'cpu' },
+      { id: 'Firma & Banka', label: 'Firma & Banka', icon: 'building-2' },
+      { id: 'Röportaj & Özet', label: 'Röportaj & Özet', icon: 'mic' },
+      { id: 'Sektör Kaynakları', label: 'Sektör Kaynakları', icon: 'book-open' },
+      { id: 'İş İlanları', label: 'İş İlanları', icon: 'briefcase' },
+      { id: 'Eğitimler', label: 'Eğitimler', icon: 'graduation-cap' }
+    ];
+
+    const CATEGORY_COLORS = {
+      'Ödeme Sistemleri': 'bg-blue-50 text-blue-700 border-blue-200',
+      'AI ve Fintech': 'bg-violet-50 text-violet-700 border-violet-200',
+      'Fintech Teknolojileri': 'bg-cyan-50 text-cyan-700 border-cyan-200',
+      'Firma & Banka': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+      'Röportaj & Özet': 'bg-amber-50 text-amber-700 border-amber-200',
+      'Sektör Kaynakları': 'bg-indigo-50 text-indigo-700 border-indigo-200',
+      'İş İlanları': 'bg-rose-50 text-rose-700 border-rose-200',
+      'Eğitimler': 'bg-teal-50 text-teal-700 border-teal-200'
+    };
+
+    const ITEMS = [
+      {
+        id: 'item-1',
+        title: 'Straddle Stealth Moddan Çıktı: $4 Milyar Hacim ve Sıfır Dolandırıcılık',
+        category: 'Ödeme Sistemleri',
+        region: 'Global',
+        date: '2026-12-15',
+        source: 'FinTech Global',
+        url: 'https://fintech.global/2026/12/15/straddle-exits-stealth-with-4bn-in-volume-and-zero-fraud/',
+        summary: 'Ödeme altyapısı girişimi Straddle, 4 milyar dolarlık işlem hacmiyle stealth moddan çıktı. Platform, yapay zekâ ajanları için MCP sunucusu, CLI ve tek günlük sandbox entegrasyonu sunuyor.',
+        highlights: [
+          'Yetkisiz iade oranlarını Nacha eşiklerinin 8 kat altında tutan risk motoru',
+          'CEO Keith Raphael: "AI ajanları da insanlar kadar para hareket ettirecek"',
+          'Kart dışı çoklu raylarda (multi-rail) ertesi gün takas ve anlık defter kaydı'
+        ],
+        tags: ['Çoklu Ray', 'AI Ajanları', 'Risk Motoru']
+      },
+      {
+        id: 'item-2',
+        title: 'J.P. Morgan Payments "Agentic Banking" İlkelerini Yayımladı',
+        category: 'AI ve Fintech',
+        region: 'Global',
+        date: '2026-12-15',
+        source: 'FF News',
+        url: 'https://ffnews.com/news/insights-from-j-p-morgan-payments-on-ai-agents-entering-the-financial-system-7a6b977d',
+        summary: 'J.P. Morgan Payments, yapay zekâ ajanlarının finansal sistemde güvenli biçimde işlem yapabilmesi için yönetişim, yetkilendirme ve kimlik standartlarını belirleyen çerçevesini duyurdu.',
+        highlights: [
+          'Otonom AI ajanları için banka düzeyinde kimlik ve yetki doğrulama ilkeleri',
+          'Kurumsal ödeme akışlarında insan gözetimi ve denetim izi standartları'
+        ],
+        tags: ['J.P. Morgan', 'Agentic Banking', 'Yönetişim']
+      },
+      {
+        id: 'item-3',
+        title: 'Aralık 2026 Dijital Para Siber Güvenlik Raporu: Ledger ve Latitude.sh',
+        category: 'Fintech Teknolojileri',
+        region: 'Global',
+        date: '2026-12-15',
+        source: 'Observatorio Blockchain',
+        url: 'https://observatorioblockchain.com/en/cybersecurity/diciembre-2026-15-dias-de-ciberataques-contra-el-dinero-digital/',
+        summary: 'Ledger, Bitcoin Taproot hesaplarında imza/özel anahtar zafiyetini raporlarken; Latitude.sh yapay zekâ destekli siber saldırılara karşı altyapısını yeni koruma sistemleriyle güçlendiriyor.',
+        highlights: [
+          '10 Aralık: Taproot imzalarından özel anahtar sızma riskine karşı yama uyarısı',
+          '14 Aralık: AI destekli saldırılara karşı sıfırdan altyapı yenileme duyurusu'
+        ],
+        tags: ['Siber Güvenlik', 'Kripto Saklama', 'Altyapı']
+      },
+      {
+        id: 'item-4',
+        title: 'FinTech Akademi: Finans Sektörü İçin Dijital Güvenin Tasarlanması',
+        category: 'Eğitimler',
+        region: 'TR',
+        date: '2026-12-15',
+        source: 'FinTech İstanbul',
+        url: 'https://akademi.fintechistanbul.org/',
+        summary: 'FinTech İstanbul Akademi, finansal teknoloji profesyonelleri için dijital güven tasarımı ve veri odaklı yeni nesil sertifika programlarını yayına aldı.',
+        highlights: [
+          'Sektör profesyonellerinden stratejik içerik ve bütünsel yaklaşım',
+          'Tamamlama sonrası doğrulanabilir dijital sertifika'
+        ],
+        tags: ['Sertifika', 'Dijital Güven', 'FinTech İstanbul']
+      },
+      {
+        id: 'item-5',
+        title: 'Product Manager (Fintech) — Yemeksepeti (İstanbul)',
+        category: 'İş İlanları',
+        region: 'TR',
+        date: '2026-12-14',
+        source: 'Indeed Türkiye',
+        url: 'https://tr.indeed.com/q-fintech-l-istanbul-is-ilanlari.html',
+        summary: 'Yemeksepeti, İstanbul ekibi için ödeme sistemleri ve finansal ürün akışlarını yönetecek 4–5 yıl deneyimli Fintech Ürün Yöneticisi arıyor.',
+        highlights: [
+          'Konum: İstanbul · Deneyim: 4–5 yıl ürün yönetimi',
+          'Odak: Ödeme deneyimi, cüzdan ve finansal ürün optimizasyonu'
+        ],
+        tags: ['Ürün Yönetimi', 'İstanbul', 'Yemeksepeti']
+      },
+      {
+        id: 'item-6',
+        title: 'Fintech Ürün Yöneticisi — Finansal Dönüşüm A.Ş.',
+        category: 'İş İlanları',
+        region: 'TR',
+        date: '2026-12-13',
+        source: 'İŞAĞI',
+        url: 'https://isagi.com.tr/Jobs?category=Finans',
+        summary: 'Finansal Dönüşüm A.Ş., dijital finans ve ödeme ürünleri yol haritasına liderlik edecek Fintech Ürün Yöneticisi pozisyonu için başvuruları açtı.',
+        highlights: [
+          'Kategori: Finans & Fintech Ürün Yönetimi',
+          'Banka ve fintech entegrasyon süreçlerinde uçtan uca sorumluluk'
+        ],
+        tags: ['Fintech PM', 'Kariyer', 'Türkiye']
+      },
+      {
+        id: 'item-7',
+        title: 'Payward (Kraken) OCC\'den Ulusal Trust Bank Şartlı Onayı Aldı',
+        category: 'Firma & Banka',
+        region: 'Global',
+        date: '2026-12-12',
+        source: 'BPI Insights',
+        url: 'https://bpi.com/bpinsights-december-12-2026/',
+        summary: 'Kraken\'in ana şirketi Payward, ABD Para Birimi Denetleme Ofisi\'nden (OCC) dijital varlık saklama hizmetleri için ulusal trust bank lisansı şartlı onayını aldı.',
+        highlights: [
+          'OCC ve FDIC, GENIUS Act kapsamında stablecoin ihraç kurallarını netleştirdi',
+          'Geleneksel bankacılık ile kripto saklama arasındaki regülasyon köprüsü güçleniyor'
+        ],
+        tags: ['OCC', 'Trust Bank', 'Stablecoin']
+      },
+      {
+        id: 'item-8',
+        title: 'Network Team Lead & Saha Satış Temsilcisi (Fintech) İlanları',
+        category: 'İş İlanları',
+        region: 'TR',
+        date: '2026-12-12',
+        source: 'Kariyer.net',
+        url: 'https://www.kariyer.net/is-ilani/pratik-insan-kaynaklari-ise-alim-network-team-lead-fintech-4396177',
+        summary: 'Fintech altyapı ve ödeme sistemleri alanında Network Team Lead ve saha satış temsilcisi rolleri için güncel alımlar devam ediyor.',
+        highlights: [
+          'Teknik Liderlik: Fintech ağ ve güvenlik operasyonları yönetimi',
+          'Saha Satış: Üye iş yeri kazanımı ve POS/ödeme çözümleri'
+        ],
+        tags: ['Network Lead', 'Saha Satış', 'Kariyer.net']
+      },
+      {
+        id: 'item-9',
+        title: 'Webrazzi Fintech 2026 İstanbul\'da 15. Kez Düzenlendi',
+        category: 'Firma & Banka',
+        region: 'TR',
+        date: '2026-12-10',
+        source: 'Dijital Haber / Webrazzi',
+        url: 'https://www.dijitalhaber.com.tr/sirketler/finans-ve-teknoloji-ekosistemi-webrazzi-fintech-2026-da-bulustu-42284',
+        summary: 'Türkiye İş Bankası, Garanti BBVA Kripto, Paycell, Architecht, MetropolCard ve Ödeal sponsorluğunda gerçekleşen konferansta açık bankacılık, stabil paralar ve AI ödemeleri ele alındı.',
+        highlights: [
+          '9 Aralık\'ta Wyndham Grand İstanbul Levent\'te yoğun katılım',
+          'ING Hubs Türkiye, Craftgate, Moka United ve donnerstag.ai yöneticileri sahnedeydi'
+        ],
+        tags: ['Webrazzi Fintech', 'Açık Bankacılık', 'İstanbul']
+      },
+      {
+        id: 'item-10',
+        title: 'Yapay Zeka ile Finansal Teknolojiler Sertifika Programı (5 Modül)',
+        category: 'Eğitimler',
+        region: 'TR',
+        date: '2026-12-10',
+        source: 'Mindset',
+        url: 'https://mindset.com.tr/egitimler/yapay-zeka-ile-finansal-teknolojiler-sertifika-programi',
+        summary: 'Dijital bankacılık, AI ile dolandırıcılık tespiti, alternatif veriyle kredi skorlama ve robo-danışmanlık konularını kapsayan canlı online sertifika programı.',
+        highlights: [
+          '5 ana modül: Ekosistem, Ödeme & AI, Fraud Tespiti, Kredi Skorlama, Robo-Danışmanlık',
+          'Ek programlar: AI Governance (40 saat) ve AI ile Finansal Analiz (30 saat)'
+        ],
+        tags: ['Canlı Online', 'AI Governance', 'Kredi Skorlama']
+      },
+      {
+        id: 'item-11',
+        title: 'FinTech Executive Education Program — Harvard Business School',
+        category: 'Eğitimler',
+        region: 'Global',
+        date: '2026-12-10',
+        source: 'DigitalDefynd / HBS',
+        url: 'https://digitaldefynd.com/best-fintech-courses/',
+        summary: 'Üst düzey yöneticiler ve finans liderleri için 6 haftalık online program; AI, blockchain, CBDC, dijital ödemeler ve regülasyon konularına odaklanıyor.',
+        highlights: [
+          'Süre: 6 hafta + 1 hafta oryantasyon (haftalık 8-10 saat)',
+          'Alternatifler: Columbia AI for Finance ($4,800) ve Wharton FinTech (Coursera)'
+        ],
+        tags: ['Executive Education', 'Harvard', 'CBDC']
+      },
+      {
+        id: 'item-12',
+        title: 'Ödeal Taksi Mali Cihazı İçin GİB Onayını Aldı',
+        category: 'Ödeme Sistemleri',
+        region: 'TR',
+        date: '2026-12-09',
+        source: 'Fintechtime',
+        url: 'https://fintechtime.com/2026/11/webrazzi-fintech-2026nin-ilk-konusmacilari-aciklandi/',
+        summary: 'Ödeme teknolojileri şirketi Ödeal, taksilere yönelik yeni nesil mali cihaz çözümü için Gelir İdaresi Başkanlığı (GİB) onay sürecini başarıyla tamamladı.',
+        highlights: [
+          'Taksi esnafında kayıtlı ve temassız kartlı ödeme altyapısı yaygınlaşıyor',
+          'Kurucu Fevzi Güngör liderliğinde saha ödeme cihazı yatırımları hızlandı'
+        ],
+        tags: ['Ödeal', 'GİB Onayı', 'Mali Cihaz']
+      },
+      {
+        id: 'item-13',
+        title: 'KYC\'nin Yeni Hâli: "Know Your Agent" ve Döngüdeki İnsan',
+        category: 'AI ve Fintech',
+        region: 'TR',
+        date: '2026-12-09',
+        source: 'Fintechtime',
+        url: 'https://fintechtime.com/2026/11/webrazzi-fintech-2026nin-ilk-konusmacilari-aciklandi/',
+        summary: 'Yapay zekâda "kullanım alanı" döneminin kapanıp otonom temsilcilik döneminin başlamasıyla, finansal kurumlarda "Know Your Agent" (KYA) ve insan denetimi tartışılıyor.',
+        highlights: [
+          'AI müşterinin finansal temsilcisi olabilir mi? sorusu gündemde',
+          'Otomatik kararlarda sorumluluk ve döngüdeki insan (human-in-the-loop) kontrolü'
+        ],
+        tags: ['KYA', 'KYC', 'Yapay Zekâ']
+      },
+      {
+        id: 'item-14',
+        title: 'ON Dijital\'in 2030 Hedefi: 5 Milyon Müşteri',
+        category: 'Firma & Banka',
+        region: 'TR',
+        date: '2026-12-08',
+        source: 'Fintechtime',
+        url: 'https://fintechtime.com/2026/11/webrazzi-fintech-2026nin-ilk-konusmacilari-aciklandi/',
+        summary: 'Dijital bankacılık markası ON Dijital, 2030 yılı stratejik büyüme planı kapsamında 5 milyon aktif müşteri hedefine ulaşmayı amaçladığını duyurdu.',
+        highlights: [
+          'Dijital bankacılıkta ölçeklenme ve müşteri kazanım hızı artıyor',
+          'Aynı dönemde HiCCUP da $42 milyonluk yatırım turunu duyurdu'
+        ],
+        tags: ['ON Dijital', 'Dijital Bankacılık', '2030 Hedefi']
+      },
+      {
+        id: 'item-15',
+        title: 'Türkiye\'de Haftanın Fintech Gündemi ve Cüzdan Entegrasyonları',
+        category: 'Fintech Teknolojileri',
+        region: 'TR',
+        date: '2026-12-06',
+        source: 'Finansal Teknoloji',
+        url: 'https://finansalteknoloji.com/haber/turkiye-de-haftanin-fintech-gundemi-30-kasim-6-aralik-2026_ID1623',
+        summary: 'Aralık ayının ilk haftasında Türkiye fintech gündeminde ödeme sistemlerindeki yeni iş birlikleri, dijital cüzdan entegrasyonları ve bankacılıkta yapay zekâ uygulamaları öne çıktı.',
+        highlights: [
+          'Banka-fintech iş birliklerinde cüzdan entegrasyonları hız kazandı',
+          'Ödeme altyapılarında API standardizasyonu ve anlık mutabakat'
+        ],
+        tags: ['Dijital Cüzdan', 'İş Birliği', 'Haftalık Özet']
+      },
+      {
+        id: 'item-16',
+        title: 'Tokenized, FinTech Connect\'te 7/24 Ödeme Çözümlerini Tanıttı',
+        category: 'Ödeme Sistemleri',
+        region: 'Global',
+        date: '2026-12-01',
+        source: 'Gate.tr',
+        url: 'https://www.gate.tr/news/detail/tokenized-showcases-247-payment-solutions-at-fintech-connect-on-december-1-61781',
+        summary: 'Tokenized, FinTech Connect etkinliğinde finans kuruluşlarının kesintisiz 7/24 işlem ve takas yapabilmesini sağlayan tokenleştirilmiş ödeme altyapısını sergiledi.',
+        highlights: [
+          'Mesai saatleri dışındaki likidite ve takas darboğazlarına çözüm',
+          'Bankalar arası anlık tokenleştirilmiş mutabakat'
+        ],
+        tags: ['Tokenizasyon', '7/24 Ödeme', 'FinTech Connect']
+      },
+      {
+        id: 'item-17',
+        title: 'Fintechtime Aralık 2026 Sayısı: E-Ticarette 4,57 Trilyon TL Hacim',
+        category: 'Sektör Kaynakları',
+        region: 'TR',
+        date: '2026-12-01',
+        source: 'Fintechtime',
+        url: 'https://fintechtime.com/2026/12/fintechtime-aralik-2026-sayisi-cikti/',
+        summary: 'Fintechtime Aralık sayısında alışveriş finansmanı, dijital güvenlik ve yeni düzenlemeler mercek altına alındı. Türkiye\'de 2025 e-ticaret hacminin 4,57 trilyon TL\'yi aştığı vurgulandı.',
+        highlights: [
+          'E-ticaret ödemelerinin %62,5\'i kartlarla gerçekleştirildi',
+          'Avrupa Ekonomik Alanı\'nda bildirilen hileli ödeme tutarı 4,2 milyar euroya ulaştı'
+        ],
+        tags: ['Dergi', 'E-Ticaret', 'Dijital Güvenlik']
+      },
+      {
+        id: 'item-18',
+        title: 'FT Partners FinTech Insights: %74 Kârlılık ve $58 Milyar Fonlama',
+        category: 'Sektör Kaynakları',
+        region: 'Global',
+        date: '2026-12-01',
+        source: 'FT Partners',
+        url: 'https://www.ftpartners.com/fintech-strategic-insights',
+        summary: 'FT Partners raporuna göre en büyük halka açık fintech şirketlerinin %74\'ü kârlı duruma geçti; özsermaye fonlaması %53 artışla 58 milyar dolara ulaştı.',
+        highlights: [
+          'Fintech şirketleri M&A işlemlerinde ilk kez bankalardan daha fazla satın alma yaptı',
+          'Model ML $250M Seri B ($1.5B değerleme) ve Setpoint $330M stratejik yatırım aldı'
+        ],
+        tags: ['Yatırım Raporu', 'M&A', 'Kârlılık']
+      },
+      {
+        id: 'item-19',
+        title: 'Türkiye Fintech Raporu 2026: 800+ Aktif Şirket',
+        category: 'Sektör Kaynakları',
+        region: 'TR',
+        date: '2026-11-28',
+        source: 'Fintech.tr',
+        url: 'https://fintech.tr/analiz/turkiye-fintech-raporu-2026',
+        summary: 'Türkiye fintech ekosisteminde 800\'ün üzerinde aktif şirket faaliyet gösteriyor; bunların 300\'den fazlası doğrudan ödeme sistemleri alanında konumlanıyor.',
+        highlights: [
+          'Lisanslı ödeme ve e-para kuruluşlarında bölgesel ihracat odağı',
+          'Kartlı ödemelerden anlık transferlere uzanan çift yönlü büyüme'
+        ],
+        tags: ['Pazar Raporu', 'Lisanslar', 'Ekosistem']
+      },
+      {
+        id: 'item-20',
+        title: 'Finansta Dijitalleşme Zirvesi 2026: Sektör Liderleri Ne Dedi?',
+        category: 'Röportaj & Özet',
+        region: 'TR',
+        date: '2026-11-24',
+        source: 'Capital',
+        url: 'https://www.capital.com.tr/haberler/tum-haberler/finansta-dijitallesme-ve-teknoloji-zirvesi-2026-basladi-sektorun-liderleri-gelecegin-rotasini-ciziyor',
+        summary: 'FKB Başkanı Hakan Karamanlı 80 bin+ şirkete $3.5 milyar finansman sağlandığını açıkladı. Moka United CEO\'su Gizem Moral, Octet CEO\'su Derya Ekemen Fidan ve QNBpay GM Rahşan Kavas gelecek vizyonunu paylaştı.',
+        highlights: [
+          'Moka United: Türkiye dışında 6 ülkede yerel ofislerle global açılım',
+          'Octet Türkiye: "Belge dijitalleşti, sıra ise kararda"',
+          'QNBpay: "Ödemeler dünyası basit, esnek ve güvenli olmalı"'
+        ],
+        tags: ['Zirve Özeti', 'CEO Görüşleri', 'Global Açılım']
+      },
+      {
+        id: 'item-21',
+        title: 'DigitalTalks Fintech Konferansı \'26 Program ve Konuşmacı Özeti',
+        category: 'Röportaj & Özet',
+        region: 'TR',
+        date: '2026-11-20',
+        source: 'DigitalTalks',
+        url: 'https://digitaltalks.org/etkinlik/fintech-konferansi26/',
+        summary: 'Mastercard, Dgpays, Commencis, Fraud.com, Token ve Paywall yöneticileri üretken yapay zekâ, bölgesel açılım, biyometrik güven ve ödeme orkestrasyonunu tartıştı.',
+        highlights: [
+          'Commencis Chief AI Officer Duru Kızılkayak: AI\'da satın almak mı, sistem kurmak mı?',
+          'Paywall CTO Enes Selman Tütüncü: Yüksek hacimde ödeme orkestrasyonu artık zorunluluk'
+        ],
+        tags: ['Konferans', 'Ödeme Orkestrasyonu', 'Biyometri']
+      },
+      {
+        id: 'item-22',
+        title: 'Podcast Özeti: Midas Ürün GMY Ege Eryılmaz ile Yatırım Dinamikleri',
+        category: 'Röportaj & Özet',
+        region: 'TR',
+        date: '2026-11-18',
+        source: 'DigitalTalks / Apple Podcasts',
+        url: 'https://podcasts.apple.com/us/podcast/t%C3%BCrkiye-fintech-d%C3%BCnyas%C4%B1nda-yat%C4%B1r%C4%B1m%C4%B1n-yeni-dinamikleri/id1552285200?i=1000761846719&l=ko',
+        summary: 'Midas Ürün Geliştirmeden Sorumlu GMY Ege Eryılmaz, bireysel yatırımcı davranışlarındaki dönüşümü ve Türkiye fintech ekosisteminde yatırım ürünlerinin geleceğini değerlendirdi.',
+        highlights: [
+          'Bireysel yatırımcılar için sadeleştirilmiş ürün deneyimi',
+          'Yurt içi ve yurt dışı sermaye piyasalarına erişimin demokratikleşmesi'
+        ],
+        tags: ['Podcast', 'Midas', 'WealthTech']
+      },
+      {
+        id: 'item-23',
+        title: 'Agentic AI ile Otonom Finansal Karar Alma ve 2026 Trendleri',
+        category: 'AI ve Fintech',
+        region: 'TR',
+        date: '2026-11-16',
+        source: 'Craftgate Blog',
+        url: 'https://craftgate.io/blog/2026-fintech-trendleri',
+        summary: 'Craftgate analizine göre Agentic AI sistemleri 2026\'da yalnızca veri analizi yapmıyor; portföy dengeleme, tasarruf planı ve fatura optimizasyonunu otonom olarak yürütüyor.',
+        highlights: [
+          'Küresel fintech pazarının 2032\'ye %16,2 CAGR ile $1,12 trilyona ulaşması bekleniyor',
+          'Gömülü finans (Embedded Finance) ve ölçeklenebilir SaaS entegrasyonları öne çıkıyor'
+        ],
+        tags: ['Agentic AI', 'Craftgate', 'Gömülü Finans']
+      },
+      {
+        id: 'item-24',
+        title: 'AI Fundamentals in Financial Services — Oxford Saïd (Coursera)',
+        category: 'Eğitimler',
+        region: 'Global',
+        date: '2026-11-15',
+        source: 'Coursera / Oxford',
+        url: 'https://www.coursera.org/courses?query=fintech',
+        summary: 'Oxford Üniversitesi Saïd Business School tarafından sunulan program; finansal hizmetlerde makine öğrenmesi, sorumlu yapay zekâ, dolandırıcılık tespiti ve kredi riski modellemelerini öğretiyor.',
+        highlights: [
+          'Puan: 4.7★ · Süre: 1–4 Hafta · Ön koşulsuz',
+          'Konular: NLP, AI Kişiselleştirme, Derin Öğrenme ve Finansal Regülasyon'
+        ],
+        tags: ['Oxford', 'Coursera', 'AI Finans']
+      }
+    ];
+
+    const STORAGE_KEYS = {
+      recipients: 'finpulse_recipients_v1',
+      saved: 'finpulse_saved_v1'
+    };
+
+    const state = {
+      search: '',
+      dateRange: 'all',
+      region: 'all',
+      category: 'all',
+      sort: 'newest',
+      savedOnly: false,
+      savedIds: [],
+      recipients: [
+        { email: 'cemyilmaz.ist@gmail.com', active: true, locked: true }
+      ],
+      selectedItemId: null
+    };
+
+    let categoryChartInstance = null;
+    let regionChartInstance = null;
+
+    function loadPersistedState() {
+      try {
+        const savedRec = localStorage.getItem(STORAGE_KEYS.recipients);
+        if (savedRec) {
+          const parsed = JSON.parse(savedRec);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            state.recipients = parsed;
+          }
+        }
+        const savedIds = localStorage.getItem(STORAGE_KEYS.saved);
+        if (savedIds) {
+          const parsedIds = JSON.parse(savedIds);
+          if (Array.isArray(parsedIds)) {
+            state.savedIds = parsedIds;
+          }
+        }
+      } catch (e) {
+        // Storage unavailable in restricted environments
+      }
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.recipients, JSON.stringify(state.recipients));
+        localStorage.setItem(STORAGE_KEYS.saved, JSON.stringify(state.savedIds));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const colors = {
+        info: 'bg-slate-900 text-white border-slate-700',
+        success: 'bg-emerald-700 text-white border-emerald-600',
+        error: 'bg-rose-700 text-white border-rose-600'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-medium shadow-lg border flex items-center gap-2 transition-all ${colors[type] || colors.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 250);
+      }, 2800);
+    }
+
+    function daysDiff(dateStr) {
+      const a = new Date(ANCHOR_DATE + 'T00:00:00');
+      const b = new Date(dateStr + 'T00:00:00');
+      return Math.round((a - b) / (1000 * 60 * 60 * 24));
+    }
+
+    function formatDateTr(dateStr) {
+      const months = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+      const [y, m, d] = dateStr.split('-');
+      return `${parseInt(d, 10)} ${months[parseInt(m, 10) - 1]} ${y}`;
+    }
+
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      let list = ITEMS.filter(item => {
+        if (state.savedOnly && !state.savedIds.includes(item.id)) return false;
+        if (state.region !== 'all' && item.region !== state.region) return false;
+        if (state.category !== 'all' && item.category !== state.category) return false;
+
+        const diff = daysDiff(item.date);
+        if (state.dateRange === 'today' && diff !== 0) return false;
+        if (state.dateRange === '7d' && diff > 7) return false;
+        if (state.dateRange === '30d' && diff > 30) return false;
+
+        if (q) {
+          const hay = [item.title, item.summary, item.source, item.category, ...(item.tags || [])].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (state.sort === 'newest') return b.date.localeCompare(a.date);
+        if (state.sort === 'oldest') return a.date.localeCompare(b.date);
+        if (state.sort === 'tr-first') {
+          if (a.region !== b.region) return a.region === 'TR' ? -1 : 1;
+          return b.date.localeCompare(a.date);
+        }
+        if (state.sort === 'global-first') {
+          if (a.region !== b.region) return a.region === 'Global' ? -1 : 1;
+          return b.date.localeCompare(a.date);
+        }
+        return 0;
+      });
+
+      return list;
+    }
+
+    function renderFilterButtons() {
+      document.querySelectorAll('.date-filter-btn').forEach(btn => {
+        const active = btn.dataset.date === state.dateRange;
+        btn.className = `date-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+          active ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
+        }`;
+      });
+
+      document.querySelectorAll('.region-filter-btn').forEach(btn => {
+        const active = btn.dataset.region === state.region;
+        btn.className = `region-filter-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
+          active ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
+        }`;
+      });
+
+      const savedBtn = document.getElementById('btn-saved-only');
+      if (state.savedOnly) {
+        savedBtn.classList.add('bg-amber-500', 'text-slate-950', 'border-amber-400');
+        savedBtn.classList.remove('bg-slate-800', 'text-slate-200', 'border-slate-700');
+      } else {
+        savedBtn.classList.remove('bg-amber-500', 'text-slate-950', 'border-amber-400');
+        savedBtn.classList.add('bg-slate-800', 'text-slate-200', 'border-slate-700');
+      }
+      document.getElementById('saved-count-badge').textContent = state.savedIds.length;
+    }
+
+    function renderCategoryChips() {
+      const container = document.getElementById('category-chips');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const active = state.category === cat.id;
+        return `
+          <button type="button" data-cat="${cat.id}" class="cat-chip shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+            active
+              ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+              : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900'
+          }">
+            <i data-lucide="${cat.icon}" class="w-3.5 h-3.5"></i>
+            <span>${cat.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.cat-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          renderAll();
+        });
+      });
+    }
+
+    function renderKPIs(filtered) {
+      const todayCount = filtered.filter(i => i.date === ANCHOR_DATE).length;
+      const trCount = filtered.filter(i => i.region === 'TR').length;
+      const globalCount = filtered.filter(i => i.region === 'Global').length;
+      const aiPayCount = filtered.filter(i => i.category === 'AI ve Fintech' || i.category === 'Ödeme Sistemleri').length;
+      const activeRecCount = state.recipients.filter(r => r.active).length;
+
+      document.getElementById('kpi-total').textContent = filtered.length;
+      document.getElementById('kpi-today-sub').textContent = `${todayCount} bugün`;
+      document.getElementById('kpi-region-split').textContent = `${trCount} / ${globalCount}`;
+      document.getElementById('kpi-ai-pay').textContent = aiPayCount;
+      document.getElementById('kpi-recipients').textContent = activeRecCount;
+      document.getElementById('recipient-count-badge').textContent = activeRecCount;
+    }
+
+    function renderCards(filtered) {
+      const grid = document.getElementById('news-grid');
+      const empty = document.getElementById('empty-state');
+      const heading = document.getElementById('feed-heading');
+
+      const dateLabels = { today: 'Bugün (15 Ara)', '7d': 'Son 7 Gün', '30d': 'Son 30 Gün', all: 'Tüm Tarihler' };
+      heading.textContent = `Canlı Akış · ${dateLabels[state.dateRange]} (${filtered.length})`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(item => {
+        const isSaved = state.savedIds.includes(item.id);
+        const catClass = CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
+        const regionBadge = item.region === 'TR'
+          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-red-50 text-red-700 border border-red-200">🇹🇷 Yurt İçi</span>'
+          : '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-sky-50 text-sky-700 border border-sky-200">🌍 Yurt Dışı</span>';
+        const isToday = item.date === ANCHOR_DATE;
+
+        return `
+          <article data-id="${item.id}" class="news-card card-hover bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm flex flex-col justify-between gap-3 cursor-pointer">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold border ${catClass}">${item.category}</span>
+                  ${regionBadge}
+                  ${isToday ? '<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">YENİ</span>' : ''}
+                </div>
+                <button type="button" data-bookmark="${item.id}" class="bookmark-btn p-1.5 rounded-lg border transition ${
+                  isSaved ? 'bg-amber-50 border-amber-200 text-amber-600' : 'bg-slate-50 border-slate-200 text-slate-400 hover:text-slate-700'
+                }" title="Kaydet">
+                  <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}"></i>
+                </button>
+              </div>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">${item.title}</h3>
+              <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">${item.summary}</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] text-slate-500">
+              <div class="flex items-center gap-1.5 truncate">
+                <span class="font-semibold text-slate-700 truncate">${item.source}</span>
+                <span>·</span>
+                <span class="shrink-0">${formatDateTr(item.date)}</span>
+              </div>
+              <span class="text-blue-600 font-semibold shrink-0 inline-flex items-center gap-1">
+                Detay
+                <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.news-card').forEach(card => {
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.bookmark-btn')) return;
+          openDetailModal(card.dataset.id);
+        });
+      });
+
+      grid.querySelectorAll('.bookmark-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          toggleBookmark(btn.dataset.bookmark);
+        });
+      });
+    }
+
+    function renderRecipients() {
+      const listEl = document.getElementById('recipients-list');
+      listEl.innerHTML = state.recipients.map((rec, idx) => `
+        <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border ${rec.active ? 'bg-slate-50 border-slate-200' : 'bg-slate-50/50 border-slate-100 opacity-60'}">
+          <label class="flex items-center gap-2 min-w-0 cursor-pointer flex-1">
+            <input type="checkbox" data-idx="${idx}" class="rec-toggle rounded text-blue-600 focus:ring-blue-500" ${rec.active ? 'checked' : ''} />
+            <span class="text-xs font-medium text-slate-800 truncate">${rec.email}</span>
+            ${rec.locked ? '<span class="px-1.5 py-0.2 rounded text-[10px] font-semibold bg-blue-100 text-blue-700 shrink-0">Ana</span>' : ''}
+          </label>
+          ${!rec.locked ? `
+            <button type="button" data-remove="${idx}" class="rec-remove p-1 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Kaldır">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            </button>
+          ` : ''}
+        </div>
+      `).join('');
+
+      listEl.querySelectorAll('.rec-toggle').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const i = parseInt(cb.dataset.idx, 10);
+          state.recipients[i].active = cb.checked;
+          persistState();
+          renderKPIs(getFilteredItems());
+        });
+      });
+
+      listEl.querySelectorAll('.rec-remove').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = parseInt(btn.dataset.remove, 10);
+          const removed = state.recipients.splice(i, 1);
+          persistState();
+          renderRecipients();
+          renderKPIs(getFilteredItems());
+          lucide.createIcons();
+          showToast(`${removed[0].email} listeden kaldırıldı.`, 'info');
+        });
+      });
+    }
+
+    function renderCharts(filtered) {
+      const catCounts = {};
+      CATEGORIES.slice(1).forEach(c => { catCounts[c.id] = 0; });
+      filtered.forEach(item => {
+        if (catCounts[item.category] !== undefined) catCounts[item.category]++;
+      });
+
+      const catLabels = Object.keys(catCounts);
+      const catData = Object.values(catCounts);
+
+      if (categoryChartInstance) categoryChartInstance.destroy();
+      const ctxCat = document.getElementById('categoryChart').getContext('2d');
+      categoryChartInstance = new Chart(ctxCat, {
+        type: 'bar',
+        data: {
+          labels: catLabels,
+          datasets: [{
+            label: 'Kayıt Sayısı',
+            data: catData,
+            backgroundColor: '#2563eb',
+            borderRadius: 6,
+            barThickness: 14
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { beginAtZero: true, ticks: { stepSize: 1, precision: 0, font: { size: 11 } }, grid: { color: '#f1f5f9' } },
+            y: { ticks: { font: { size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+
+      const trCount = filtered.filter(i => i.region === 'TR').length;
+      const globalCount = filtered.filter(i => i.region === 'Global').length;
+
+      if (regionChartInstance) regionChartInstance.destroy();
+      const ctxReg = document.getElementById('regionChart').getContext('2d');
+      regionChartInstance = new Chart(ctxReg, {
+        type: 'doughnut',
+        data: {
+          labels: ['Yurt İçi (TR)', 'Yurt Dışı (Global)'],
+          datasets: [{
+            data: [trCount, globalCount],
+            backgroundColor: ['#ef4444', '#0284c7'],
+            borderWidth: 2,
+            borderColor: '#ffffff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '64%',
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+          }
+        }
+      });
+    }
+
+    function toggleBookmark(id) {
+      const idx = state.savedIds.indexOf(id);
+      if (idx >= 0) {
+        state.savedIds.splice(idx, 1);
+        showToast('Kaydedilenlerden çıkarıldı.', 'info');
+      } else {
+        state.savedIds.push(id);
+        showToast('Kaydedilenlere eklendi.', 'success');
+      }
+      persistState();
+      renderAll();
+      if (state.selectedItemId === id) openDetailModal(id);
+    }
+
+    function openDetailModal(id) {
+      const item = ITEMS.find(i => i.id === id);
+      if (!item) return;
+      state.selectedItemId = id;
+
+      const isSaved = state.savedIds.includes(id);
+      const catClass = CATEGORY_COLORS[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
+      document.getElementById('modal-badges').innerHTML = `
+        <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold border ${catClass}">${item.category}</span>
+        <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">${item.region === 'TR' ? '🇹🇷 Yurt İçi' : '🌍 Yurt Dışı'}</span>
+      `;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-summary').textContent = item.summary;
+      document.getElementById('modal-highlights').innerHTML = `
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Öne Çıkan Notlar</div>
+        <ul class="space-y-1.5 text-xs text-slate-700 list-disc pl-4">
+          ${(item.highlights || []).map(h => `<li>${h}</li>`).join('')}
+        </ul>
+      `;
+      document.getElementById('modal-source').textContent = item.source;
+      document.getElementById('modal-date').textContent = formatDateTr(item.date);
+      document.getElementById('modal-link').href = item.url;
+
+      const bmBtn = document.getElementById('modal-bookmark-btn');
+      bmBtn.innerHTML = `<i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-current text-amber-600' : ''}"></i><span>${isSaved ? 'Kaydedildi' : 'Kaydet'}</span>`;
+
+      document.getElementById('detail-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function buildDigestText() {
+      const filtered = getFilteredItems();
+      const dateMap = { today: 'Bugün (15 Aralık 2026)', '7d': 'Son 7 Gün', '30d': 'Son 30 Gün', all: 'Tüm Güncel Kayıtlar' };
+      const lines = [
+        `FINPULSE GÜNLÜK FİNTECH BÜLTENİ — ${formatDateTr(ANCHOR_DATE)}`,
+        `Filtre: ${dateMap[state.dateRange]} | Bölge: ${state.region === 'all' ? 'Tümü' : state.region} | Kategori: ${state.category === 'all' ? 'Tümü' : state.category}`,
+        `Toplam Kayıt: ${filtered.length}`,
+        '==================================================',
+        ''
+      ];
+      filtered.forEach((item, idx) => {
+        lines.push(`${idx + 1}. [${item.region}] [${item.category}] ${item.title}`);
+        lines.push(`   ${item.summary}`);
+        lines.push(`   Kaynak: ${item.source} (${formatDateTr(item.date)}) — ${item.url}`);
+        lines.push('');
+      });
+      return lines.join('\n');
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('Günlük bülten panoya kopyalandı.', 'success');
+        }).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Günlük bülten panoya kopyalandı.', 'success');
+      } catch (e) {
+        showToast('Panoya kopyalama başarısız oldu.', 'error');
+      }
+      ta.remove();
+    }
+
+    function triggerMailto() {
+      const activeEmails = state.recipients.filter(r => r.active).map(r => r.email);
+      if (activeEmails.length === 0) {
+        showToast('Lütfen en az bir aktif alıcı seçin.', 'error');
+        return;
+      }
+      const subject = encodeURIComponent(`Günlük Fintech Bülteni — ${formatDateTr(ANCHOR_DATE)}`);
+      const bodyText = buildDigestText().slice(0, 1800);
+      const body = encodeURIComponent(bodyText);
+      window.location.href = `mailto:${activeEmails.join(',')}?subject=${subject}&body=${body}`;
+      showToast(`${activeEmails.length} alıcı için e-posta taslağı açılıyor.`, 'success');
+    }
+
+    function triggerGmailCompose() {
+      const activeEmails = state.recipients.filter(r => r.active).map(r => r.email);
+      if (activeEmails.length === 0) {
+        showToast('Lütfen en az bir aktif alıcı seçin.', 'error');
+        return;
+      }
+      const subject = encodeURIComponent(`Günlük Fintech Bülteni — ${formatDateTr(ANCHOR_DATE)}`);
+      const bodyText = buildDigestText().slice(0, 1800);
+      const body = encodeURIComponent(bodyText);
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(activeEmails.join(','))}&su=${subject}&body=${body}`;
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+      showToast(`${activeEmails.length} alıcı için Gmail yeni ileti penceresi açılıyor.`, 'success');
+    }
+
+    function openEmailModal() {
+      const activeEmails = state.recipients.filter(r => r.active).map(r => r.email);
+      document.getElementById('modal-recipients-text').textContent = activeEmails.length ? activeEmails.join(', ') : 'Aktif alıcı seçilmedi';
+      document.getElementById('digest-preview-text').value = buildDigestText();
+      document.getElementById('email-modal').classList.remove('hidden');
+    }
+
+    function renderAll() {
+      const filtered = getFilteredItems();
+      renderFilterButtons();
+      renderCategoryChips();
+      renderKPIs(filtered);
+      renderCards(filtered);
+      renderCharts(filtered);
+      lucide.createIcons();
+    }
+
+    function initEvents() {
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('btn-clear-search');
+
+      searchInput.addEventListener('input', () => {
+        state.search = searchInput.value;
+        clearSearchBtn.classList.toggle('hidden', !state.search);
+        renderAll();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        state.search = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+      });
+
+      document.querySelectorAll('.date-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.dateRange = btn.dataset.date;
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.region-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.region = btn.dataset.region;
+          renderAll();
+        });
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById('btn-saved-only').addEventListener('click', () => {
+        state.savedOnly = !state.savedOnly;
+        renderAll();
+      });
+
+      const resetFn = () => {
+        state.search = '';
+        state.dateRange = 'all';
+        state.region = 'all';
+        state.category = 'all';
+        state.savedOnly = false;
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+      };
+
+      document.getElementById('btn-reset-filters').addEventListener('click', resetFn);
+      document.getElementById('btn-empty-reset').addEventListener('click', resetFn);
+
+      document.getElementById('add-email-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('new-email-input');
+        const email = input.value.trim().toLowerCase();
+        const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (!valid) {
+          showToast('Geçerli bir e-posta adresi girin.', 'error');
+          return;
+        }
+        if (state.recipients.some(r => r.email.toLowerCase() === email)) {
+          showToast('Bu e-posta adresi zaten listede.', 'info');
+          return;
+        }
+        state.recipients.push({ email, active: true, locked: false });
+        persistState();
+        input.value = '';
+        renderRecipients();
+        renderKPIs(getFilteredItems());
+        lucide.createIcons();
+        showToast(`${email} dağıtım listesine eklendi.`, 'success');
+      });
+
+      document.getElementById('btn-copy-digest').addEventListener('click', () => copyTextToClipboard(buildDigestText()));
+      document.getElementById('btn-open-gmail').addEventListener('click', triggerGmailCompose);
+      document.getElementById('btn-send-mailto').addEventListener('click', triggerMailto);
+      document.getElementById('btn-open-email-modal').addEventListener('click', openEmailModal);
+      document.getElementById('btn-close-email-modal').addEventListener('click', () => document.getElementById('email-modal').classList.add('hidden'));
+      document.getElementById('btn-modal-copy').addEventListener('click', () => copyTextToClipboard(document.getElementById('digest-preview-text').value));
+      document.getElementById('btn-modal-gmail').addEventListener('click', triggerGmailCompose);
+      document.getElementById('btn-modal-mailto').addEventListener('click', triggerMailto);
+
+      document.getElementById('btn-close-detail').addEventListener('click', () => document.getElementById('detail-modal').classList.add('hidden'));
+      document.getElementById('modal-bookmark-btn').addEventListener('click', () => {
+        if (state.selectedItemId) toggleBookmark(state.selectedItemId);
+      });
+
+      document.getElementById('detail-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'detail-modal') document.getElementById('detail-modal').classList.add('hidden');
+      });
+      document.getElementById('email-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'email-modal') document.getElementById('email-modal').classList.add('hidden');
+      });
+    }
+
+    async function loadLiveFeed() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.items) && data.items.length > 0) {
+            ITEMS.splice(0, ITEMS.length, ...data.items);
+          }
+          if (data.updated_at) {
+            const badge = document.querySelector('header span');
+            if (badge && badge.textContent.includes('Canlı')) {
+              badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Canlı · ${formatDateTr(data.updated_at)}`;
+            }
+          }
+        }
+      } catch (e) {
+        // Yerel dosya olarak açıldığında gömülü verilerle devam et
+      }
+      renderAll();
+    }
+
+    loadPersistedState();
+    initEvents();
+    renderRecipients();
+    renderAll();
+    loadLiveFeed();
+  </script>
+</body>
+</html>
