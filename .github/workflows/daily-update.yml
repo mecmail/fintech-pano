@@ -1,0 +1,27 @@
+name: Gunluk Fintech Panosu Guncelle
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Guncel haberleri cek
+        run: python3 update_feed.py
+      - name: Degisiklikleri kaydet
+        run: |
+          git config user.name "FinPulse Bot"
+          git config user.email "actions@github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "Gunluk fintech verileri guncellendi"
+          git push
