@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
+    {
+      "id": "rss-global-40030",
+      "title": "TEIZA to Power Malaysia-Tajikistan Digital Trade Corridor via Four Strategic Blockchain Agreements",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-16",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/teiza-signs-four-mous-in-tajikistan-to-build-the-sovereign-blockchain-infrastruc-96f8b509",
+      "summary": "TEIZA launches blockchain infrastructure for the Malaysia-Tajikistan Digital Trade Corridor. Discover how sovereign networks enable secure trade and finance.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-81251",
+      "title": "Is Consumer Duty the Industry’s Worst-Kept Secret? MorganAsh Poll Reveals Critical Awareness Gap",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-16",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/firms-charities-and-the-regulator-should-do-more-to-explain-consumer-duty-morgan-6f24c7fb",
+      "summary": "New MorganAsh poll shows 78% of pros want better Consumer Duty communication. Learn how firms can bridge the awareness gap and protect vulnerable customers.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-458053",
+      "title": "Infinite Integrates Socure RiskOS to Automate Stablecoin Compliance and Fraud Prevention",
+      "category": "Ödeme Sistemleri",
+      "region": "Global",
+      "date": "2026-12-16",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-60cc69a8",
+      "summary": "Infinite integrates Socure RiskOS for automated stablecoin compliance and fraud prevention. See how AI-native risk decisioning scales global payments. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "Global",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-global-750988",
+      "title": "Silvergate Capital Plans Strategic Spin-Off and $150M Investment from BC Partners",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-16",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/silvergate-capital-corporation-announces-plan-to-separate-silvergate-group-throu-1abb3bd1",
+      "summary": "Silvergate Capital Corporation announces a $150M investment from BC Partners and a strategic spin-off of Silvergate Group. Learn how this restructuring works.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-714849",
+      "title": "SoftBank Unveils 'AI INNOVENDOR' Brand to Drive Global Telecom AI Infrastructure",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-15",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/softbank-unveils-ai-innovendor-ahead-of-mwc27-7b477683",
+      "summary": "SoftBank launches AI INNOVENDOR to provide global telecom carriers with AI infrastructure and LLMs. See how SoftBank is scaling AI solutions at MWC27.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
     {
       "id": "rss-tr-848627",
       "title": "DenizBank Altı Sürdürülebilirlik Girişimini Londra’da Yatırımcılarla Buluşturdu",
@@ -736,102 +826,6 @@
         "Tokenizasyon",
         "7/24 Ödeme",
         "FinTech Connect"
-      ]
-    },
-    {
-      "id": "item-17",
-      "title": "Fintechtime Aralık 2026 Sayısı: E-Ticarette 4,57 Trilyon TL Hacim",
-      "category": "Sektör Kaynakları",
-      "region": "TR",
-      "date": "2026-12-01",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/fintechtime-aralik-2026-sayisi-cikti/",
-      "summary": "Fintechtime Aralık sayısında alışveriş finansmanı, dijital güvenlik ve yeni düzenlemeler mercek altına alındı. Türkiye'de 2025 e-ticaret hacminin 4,57 trilyon TL'yi aştığı vurgulandı.",
-      "highlights": [
-        "E-ticaret ödemelerinin %62,5'i kartlarla gerçekleştirildi",
-        "Avrupa Ekonomik Alanı'nda bildirilen hileli ödeme tutarı 4,2 milyar euroya ulaştı"
-      ],
-      "tags": [
-        "Dergi",
-        "E-Ticaret",
-        "Dijital Güvenlik"
-      ]
-    },
-    {
-      "id": "item-18",
-      "title": "FT Partners FinTech Insights: %74 Kârlılık ve $58 Milyar Fonlama",
-      "category": "Sektör Kaynakları",
-      "region": "Global",
-      "date": "2026-12-01",
-      "source": "FT Partners",
-      "url": "https://www.ftpartners.com/fintech-strategic-insights",
-      "summary": "FT Partners raporuna göre en büyük halka açık fintech şirketlerinin %74'ü kârlı duruma geçti; özsermaye fonlaması %53 artışla 58 milyar dolara ulaştı.",
-      "highlights": [
-        "Fintech şirketleri M&A işlemlerinde ilk kez bankalardan daha fazla satın alma yaptı",
-        "Model ML $250M Seri B ($1.5B değerleme) ve Setpoint $330M stratejik yatırım aldı"
-      ],
-      "tags": [
-        "Yatırım Raporu",
-        "M&A",
-        "Kârlılık"
-      ]
-    },
-    {
-      "id": "item-19",
-      "title": "Türkiye Fintech Raporu 2026: 800+ Aktif Şirket",
-      "category": "Sektör Kaynakları",
-      "region": "TR",
-      "date": "2026-11-28",
-      "source": "Fintech.tr",
-      "url": "https://fintech.tr/analiz/turkiye-fintech-raporu-2026",
-      "summary": "Türkiye fintech ekosisteminde 800'ün üzerinde aktif şirket faaliyet gösteriyor; bunların 300'den fazlası doğrudan ödeme sistemleri alanında konumlanıyor.",
-      "highlights": [
-        "Lisanslı ödeme ve e-para kuruluşlarında bölgesel ihracat odağı",
-        "Kartlı ödemelerden anlık transferlere uzanan çift yönlü büyüme"
-      ],
-      "tags": [
-        "Pazar Raporu",
-        "Lisanslar",
-        "Ekosistem"
-      ]
-    },
-    {
-      "id": "item-20",
-      "title": "Finansta Dijitalleşme Zirvesi 2026: Sektör Liderleri Ne Dedi?",
-      "category": "Röportaj & Özet",
-      "region": "TR",
-      "date": "2026-11-24",
-      "source": "Capital",
-      "url": "https://www.capital.com.tr/haberler/tum-haberler/finansta-dijitallesme-ve-teknoloji-zirvesi-2026-basladi-sektorun-liderleri-gelecegin-rotasini-ciziyor",
-      "summary": "FKB Başkanı Hakan Karamanlı 80 bin+ şirkete $3.5 milyar finansman sağlandığını açıkladı. Moka United CEO'su Gizem Moral, Octet CEO'su Derya Ekemen Fidan ve QNBpay GM Rahşan Kavas gelecek vizyonunu paylaştı.",
-      "highlights": [
-        "Moka United: Türkiye dışında 6 ülkede yerel ofislerle global açılım",
-        "Octet Türkiye: \"Belge dijitalleşti, sıra ise kararda\"",
-        "QNBpay: \"Ödemeler dünyası basit, esnek ve güvenli olmalı\""
-      ],
-      "tags": [
-        "Zirve Özeti",
-        "CEO Görüşleri",
-        "Global Açılım"
-      ]
-    },
-    {
-      "id": "item-21",
-      "title": "DigitalTalks Fintech Konferansı '26 Program ve Konuşmacı Özeti",
-      "category": "Röportaj & Özet",
-      "region": "TR",
-      "date": "2026-11-20",
-      "source": "DigitalTalks",
-      "url": "https://digitaltalks.org/etkinlik/fintech-konferansi26/",
-      "summary": "Mastercard, Dgpays, Commencis, Fraud.com, Token ve Paywall yöneticileri üretken yapay zekâ, bölgesel açılım, biyometrik güven ve ödeme orkestrasyonunu tartıştı.",
-      "highlights": [
-        "Commencis Chief AI Officer Duru Kızılkayak: AI'da satın almak mı, sistem kurmak mı?",
-        "Paywall CTO Enes Selman Tütüncü: Yüksek hacimde ödeme orkestrasyonu artık zorunluluk"
-      ],
-      "tags": [
-        "Konferans",
-        "Ödeme Orkestrasyonu",
-        "Biyometri"
       ]
     }
   ]
