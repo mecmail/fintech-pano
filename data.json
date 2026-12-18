@@ -1,6 +1,438 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "items": [
+    {
+      "id": "rss-tr-963615",
+      "title": "Visa ve İst-Pay Uluslararası Para Transferini Banka Hesaplarına ve Dijital Cüzdanlara Genişletti",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-18",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/visa-ve-ist-pay-uluslararasi-para-transferini-banka-hesaplarina-ve-dijital-cuzdanlara-genisletti/",
+      "summary": "Visa ve İst-Pay, Visa Direct kapsamında yürüttükleri uluslararası para transferi iş birliğini banka hesapları ve dijital cüzdanları da kapsayacak şekilde genişletti. Visa ve İst-Pay, Temmuz 2025’te başlattıkları iş birliği kapsamında ... The post Visa ve İst-P",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-global-824852",
+      "title": "What are the biggest AI risks to the financial sector?",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/what-are-the-biggest-ai-risks-to-the-financial-sector/?utm_source=rss&utm_medium=rss&utm_campaign=what-are-the-biggest-ai-risks-to-the-financial-sector",
+      "summary": "The use of AI to conduct fraud and scams was cited as the biggest risk associated with the technology as part of a new survey. This finding comes from the ‘AI in Risk and Compliance 2026’ report, which was co-authored by RegTech Analyst and Parker &#38; Lawren",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-864760",
+      "title": "Duna targets the hidden risk in complex ownership chains",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/duna-targets-the-hidden-risk-in-complex-ownership-chains/?utm_source=rss&utm_medium=rss&utm_campaign=duna-targets-the-hidden-risk-in-complex-ownership-chains",
+      "summary": "Financial institutions are being asked to prove who really owns the businesses they onboard, and to show how they reached that conclusion. According to Duna, a new EU rule will make that harder. The EU&#8217;s Anti-Money Laundering Regulation (AMLR) takes effe",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-510004",
+      "title": "Why insurers no longer need rip-and-replace to modernise",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/why-insurers-no-longer-need-rip-and-replace-to-modernise/?utm_source=rss&utm_medium=rss&utm_campaign=why-insurers-no-longer-need-rip-and-replace-to-modernise",
+      "summary": "Insurance firms have spent years and large budgets on policy administration systems, rating engines, data warehouses and broker channels. Now they are under pressure to adopt AI-driven underwriting. IntellectAI argues that these two goals do not have to confli",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-968883",
+      "title": "Italy’s industrial recovery at risk as energy costs bite",
+      "category": "Eğitimler",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/italys-industrial-recovery-at-risk-as-energy-costs-bite/?utm_source=rss&utm_medium=rss&utm_campaign=italys-industrial-recovery-at-risk-as-energy-costs-bite",
+      "summary": "After three years of decline, Italy&#8217;s industrial production may finally be turning a corner. But according to fresh analysis from Prometeia, the recovery is weak and could still be knocked off course. High energy costs, less certain demand linked to arti",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Eğitimler"
+      ],
+      "tags": [
+        "Global",
+        "Eğitimler"
+      ]
+    },
+    {
+      "id": "rss-global-935765",
+      "title": "Tieto and Siirto expand e-invoice reach in Finland",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/tieto-and-siirto-expand-e-invoice-reach-in-finland/?utm_source=rss&utm_medium=rss&utm_campaign=tieto-and-siirto-expand-e-invoice-reach-in-finland",
+      "summary": "Tieto, the provider of the Multichannel invoice delivery service, has partnered with Siirto, the operator of a centralised e-invoice address registry, so that Finnish businesses can send electronic bills to more consumers without changing how they invoice toda",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-208381",
+      "title": "Provable brings private tokenised stock trading to Shield",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/provable-brings-private-tokenised-stock-trading-to-shield/?utm_source=rss&utm_medium=rss&utm_campaign=provable-brings-private-tokenised-stock-trading-to-shield",
+      "summary": "Provable, the developer of the Aleo network and the Shield confidential trading platform, has made tokenised US equities available for private trading on Shield, starting with Nvidia on 15 December. The shares are xStocks, tokenised equities issued by Backed, ",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-463384",
+      "title": "bunq enters Canada with MSB and PSP registrations",
+      "category": "Firma & Banka",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/bunq-enters-canada-with-msb-and-psp-registrations/?utm_source=rss&utm_medium=rss&utm_campaign=bunq-enters-canada-with-msb-and-psp-registrations",
+      "summary": "bunq, the European neobank ranked second-largest in the region by its own account, has taken its first formal step into the Canadian market after its local subsidiary obtained two key regulatory registrations. The firm&#8217;s Canadian arm has been granted Mon",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "Global",
+        "Firma & Banka"
+      ]
+    },
+    {
+      "id": "rss-global-761238",
+      "title": "WealthArc MCP plugs AI agents into global wealth data",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/wealtharc-mcp-plugs-ai-agents-into-global-wealth-data/?utm_source=rss&utm_medium=rss&utm_campaign=wealtharc-mcp-plugs-ai-agents-into-global-wealth-data",
+      "summary": "WealthArc, an independent provider of global financial data infrastructure, has launched WealthArc MCP. The new service lets AI agents tap directly into the company&#8217;s cleaned and unified financial data through the Model Context Protocol (MCP). MCP is an ",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-309481",
+      "title": "J.P. Morgan Private Bank Unveils Third-Gen AI Platform with 25 Specialized Agents",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/j-p-morgan-private-bank-launches-latest-ai-assistant-ba8692d5",
+      "summary": "J.P. Morgan Private Bank launches its 3rd-gen AI-powered platform with 25+ specialized agents. See how it automates workflows and boosts advisor capacity. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-570367",
+      "title": "Aries Launches Rust-Powered Desktop Trading Workspace for Mac and Windows",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/aries-com-launches-native-desktop-trading-app-written-in-rust-a6b633a0",
+      "summary": "Aries Desktop launches for Mac and Windows. Built in Rust, this high-speed trading workspace supports stocks, options, and AI agents. See how to trade better.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-140470",
+      "title": "USDGO Stablecoin Enables 24/7 Redemptions via WisdomTree Fund Integration",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/usdgo-will-add-a-wisdomtree-fund-to-its-reserves-to-support-24-7-redemptions-anc-7db84cde",
+      "summary": "USDGO stablecoin enables 24/7 instant redemptions by integrating WisdomTree's WTGXX fund via Anchorage Digital. Learn how this solves liquidity limits.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-987903",
+      "title": "Texas Heritage National Bank to Acquire First Capital Bank in Community Banking Deal",
+      "category": "Firma & Banka",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8",
+      "summary": "Texas Heritage National Bank agrees to acquire First Capital Bank. Learn how this community banking merger expands services and balance sheets in Texas.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "Global",
+        "Firma & Banka"
+      ]
+    },
+    {
+      "id": "rss-global-187790",
+      "title": "Barclays Data Reveals Romance Scam Losses Doubled in 2026 as AI Deepfakes Rise",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/romance-scam-losses-almost-double-in-2026-as-ai-makes-fake-partners-harder-to-sp-ff716c63",
+      "summary": "Romance scam losses doubled in 2026 as AI makes fake partners harder to spot. Barclays data shows a 93% rise in claim values. Learn how to stay safe now.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-74195",
+      "title": "Institutional Investors Shift to Long-Term Bitcoin Strategy as 82% Back it for Treasury Reserves",
+      "category": "Sektör Kaynakları",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/institutional-investors-treat-bitcoin-as-a-strategic-reserve-not-a-tactical-bet--b6ddcec2",
+      "summary": "Discover why a long-term Bitcoin strategy is now favored by 82% of institutional investors as a treasury reserve in Sygnum's latest 2026 report. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Sektör Kaynakları"
+      ],
+      "tags": [
+        "Global",
+        "Sektör Kaynakları"
+      ]
+    },
+    {
+      "id": "rss-global-679438",
+      "title": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/payjoy-introduces-blockchain-publication-of-loan-records-to-strengthen-transpare-247c0f60",
+      "summary": "Discover how PayJoy uses blockchain-based loan verification to ensure data integrity for investors. Learn how SHA-256 fingerprints prevent double-pledging.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-109120",
+      "title": "Bank of Canada Issues Urgent Post-Quantum Cryptography Migration Warning for Payment Providers",
+      "category": "Ödeme Sistemleri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods-2d5d3b53",
+      "summary": "Bank of Canada mandates post-quantum cryptography migration for PSPs by 2031. Learn how to secure payment systems against AI-driven threats. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "Global",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-852532",
+      "title": "Kaspersky Türkiye’yi de Hedef Alan Siber Casusluk Operasyonunu Ortaya Çıkardı",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-17",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/kaspersky-turkiyeyi-de-hedef-alan-siber-casusluk-operasyonunu-ortaya-cikardi/",
+      "summary": "Kaspersky, Türkiye, Pakistan ve Bangladeş’te kamu ve savunma alanında faaliyet gösteren kuruluşları hedef alan uluslararası bir siber casusluk operasyonunu ortaya çıkardı. Kaspersky Global Araştırma ve Analiz Ekibi (GReAT) uzmanları, Türkiye, ... The post Kasp",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-123953",
+      "title": "DenizBank 388 Milyon Dolarlık Finansman Sağladı",
+      "category": "Firma & Banka",
+      "region": "TR",
+      "date": "2026-12-17",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/denizbank-388-milyon-dolarlik-finansman-sagladi/",
+      "summary": "DenizBank, seküritizasyon programı kapsamında altı uluslararası yatırımcının katılımıyla 10 yıla varan vadelerde 388 milyon dolar tutarında finansman sağladı. DenizBank, uluslararası piyasalardan seküritizasyon programı kapsamında 388 milyon dolar tutarında uz",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "TR",
+        "Firma & Banka"
+      ]
+    },
+    {
+      "id": "rss-tr-177410",
+      "title": "Craftgate ve bex’ten Ödeme Orkestrasyonu Alanında İş Birliği",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-17",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/craftgate-ve-bexten-odeme-orkestrasyonu-alaninda-is-birligi/",
+      "summary": "Craftgate, Bankalararası Kart Merkezi’nin (BKM) dijital cüzdanı bex ile gerçekleştirdiği iş birliği kapsamında ödeme seçeneklerini genişletti. Ödeme orkestrasyonu platformu Craftgate, Bankalararası Kart Merkezi’nin dijital cüzdanı bex ile entegrasyonunu duyurd",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-31161",
+      "title": "Yapı Kredi FRWRD Yedi Türk Girişimini DACH Bölgesiyle Buluşturdu",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-16",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/yapi-kredi-frwrd-yedi-turk-girisimini-dach-bolgesiyle-bulusturdu/",
+      "summary": "Yapı Kredi’nin girişimcilik ve inovasyon markası FRWRD, beşinci yılında Tenity iş birliğiyle yürüttüğü FRWRD Global “Road to DACH Region” programını tamamladı. Yapı Kredi’nin Türk girişimlerinin uluslararası büyüme süreçlerini desteklemek amacıyla ... The post",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-867191",
+      "title": "VakıfBank’tan İhracata 2 Milyar Euro’luk Uzun Vadeli Finansman",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-16",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/vakifbanktan-ihracata-2-milyar-euroluk-uzun-vadeli-finansman/",
+      "summary": "VakıfBank, Hazine ve Maliye Bakanlığının karşı garantisi ve Dünya Bankası’nın kısmi garantisiyle 10 yılı aşan vadeyle 2 milyar Euro tutarında kaynak sağlayacak. VakıfBank’ın Dünya Bankası ile yürüttüğü “İmalat ve İstihdam ... The post VakıfBank’tan İhracata 2 ",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-852715",
+      "title": "Garanti BBVA Firmalar İçin Dijital Bankacılık Kanallarını Yeniledi",
+      "category": "Firma & Banka",
+      "region": "TR",
+      "date": "2026-12-16",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/garanti-bbva-firmalar-icin-dijital-bankacilik-kanallarini-yeniledi/",
+      "summary": "Garanti BBVA, tüzel ve şahıs firmalarına yönelik mobil ve internet bankacılığı arayüzlerini yeniledi. Garanti BBVA, firmaların finansal yönetim süreçlerini kolaylaştırmak ve dijital bankacılık deneyimini kişiselleştirmek amacıyla dijital kanallarını yeniledi. ",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "TR",
+        "Firma & Banka"
+      ]
+    },
+    {
+      "id": "rss-tr-479749",
+      "title": "Kuveyt Türk’ün Sağlam Kart’ına International Finance Awards 2026’dan Ödül",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-16",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/kuveyt-turkun-saglam-kartina-international-finance-awards-2026dan-odul/",
+      "summary": "Kuveyt Türk’ün geliştirdiği Sağlam Kart, International Finance Awards 2026’da “Türkiye’nin En Yenilikçi İslami Kredi Kartı” ödülünü aldı. Kuveyt Türk, katılım bankacılığı esaslarına uygun olarak geliştirdiği Sağlam Kart ile İngiltere merkezli ... The post Kuve",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
     {
       "id": "rss-global-811673",
       "title": "Weecover secures ISO 27001 certification from AENOR",
@@ -377,440 +809,6 @@
       "tags": [
         "Global",
         "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-tr-848627",
-      "title": "DenizBank Altı Sürdürülebilirlik Girişimini Londra’da Yatırımcılarla Buluşturdu",
-      "category": "Firma & Banka",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/denizbank-alti-surdurulebilirlik-girisimini-londrada-yatirimcilarla-bulusturdu/",
-      "summary": "DenizBank iştiraki NEOHUB ile Oxford Üniversitesi kökenli inovasyon danışmanlık şirketi Oxentia iş birliğiyle yürütülen TRUK Hızlandırma Programı’nın ikinci döneminde altı teknoloji girişimi Londra’da yatırımcılarla buluştu. Karbon yönetimi, enerji ve kaynak .",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Firma & Banka"
-      ],
-      "tags": [
-        "TR",
-        "Firma & Banka"
-      ]
-    },
-    {
-      "id": "rss-tr-789909",
-      "title": "Akbank İGE Kefaletli Kredilerde Mobil Onay Dönemini Başlattı",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/akbank-ige-kefaletli-kredilerde-mobil-onay-donemini-baslatti/",
-      "summary": "Akbank ve İhracatı Geliştirme A.Ş. (İGE), ihracatçı KOBİ’lerin finansmana erişim süreçlerine yönelik yeni bir dijital uygulamayı hayata geçirdi. Akbank, İhracatı Geliştirme A.Ş. (İGE) ile gerçekleştirdiği iş birliği kapsamında ihracatçı KOBİ’lerin ... The post",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-19092",
-      "title": "UNIQA Hepiyi Sigorta’ya 794,43 Milyon Dolarlık Yatırımla Ortak Oluyor",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/uniqa-hepiyi-sigortaya-79443-milyon-dolarlik-yatirimla-ortak-oluyor/",
-      "summary": "Doğan Holding ile Avusturya merkezli UNIQA Insurance Group, Hepiyi Sigorta’nın yüzde 75,66’sının devri için anlaşma imzaladı. Doğan Holding’in 2021 yılında kurduğu Hepiyi Sigorta’ya, Avrupa’nın 200 yılı aşkın geçmişe sahip sigorta ... The post UNIQA Hepiyi Sig",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-297005",
-      "title": "Migros, yeni nesil kurumsal yemek kartı Money Yemek’i tanıttı",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/migros-yeni-nesil-kurumsal-yemek-karti-money-yemeki-tanitti/",
-      "summary": "Migros, çalışan yan hakları alanında geliştirdiği yeni nesil kurumsal yemek kartı Money Yemek&#8217;i tanıttı. Binlerce anlaşmalı restoran ve kafenin yanı sıra Türkiye&#8217;nin 81 ilindeki 3.700&#8217;ü aşkın Migros ve Macrocenter mağazasında, ... The post Mi",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-557953",
-      "title": "Siber Saldırıya Uğrayan Kuruluşların Yüzde 76’sı Kurtarma Süresi Hedefini Aşıyor",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/siber-saldiriya-ugrayan-kuruluslarin-yuzde-76si-kurtarma-suresi-hedefini-asiyor/",
-      "summary": "Redington Türkiye ve Cohesity, siber saldırılar sonrasında veri kurtarma ile iş sürekliliği arasındaki farka dikkat çekiyor. Siber saldırı veya büyük bir sistem kesintisi sonrasında verilerin yedeğinin bulunması, kurumun faaliyetlerine hızla ... The post Siber",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-158783",
-      "title": "Türk Telekom 16 Uluslararası Bankadan 1,22 Milyar Dolarlık Finansman Sağladı",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/turk-telekom-16-uluslararasi-bankadan-122-milyar-dolarlik-finansman-sagladi/",
-      "summary": "Türk Telekom, 16 uluslararası bankanın katılımıyla 1,22 milyar ABD doları tutarında, beş yıl vadeli kulüp kredisi anlaşmasına imza attı. Türk Telekom, Avrupa, Asya, Körfez ve ABD’deki finans kuruluşlarının katılımıyla 1,22 ... The post Türk Telekom 16 Uluslara",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-812786",
-      "title": "Yılbaşı Alışverişinde Her 10 Kullanıcıdan 7’si Fiyat ve Kampanyaları Karşılaştırıyor",
-      "category": "Sektör Kaynakları",
-      "region": "TR",
-      "date": "2026-12-15",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/yilbasi-alisverisinde-her-10-kullanicidan-7si-fiyat-ve-kampanyalari-karsilastiriyor/",
-      "summary": "TeklifimGelsin, Yılbaşı Alışveriş Alışkanlıkları Araştırması’nın sonuçlarını paylaştı. TeklifimGelsin, geçen yıl gerçekleştirdiği Yılbaşı Alışveriş Alışkanlıkları Araştırması’nı bu yıl daha kapsamlı biçimde tekrarladı. Araştırma, tüketicilerin hediye alışveriş",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Sektör Kaynakları"
-      ],
-      "tags": [
-        "TR",
-        "Sektör Kaynakları"
-      ]
-    },
-    {
-      "id": "rss-global-450353",
-      "title": "How Reg42 is rethinking the architecture of financial compliance",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/how-reg42-is-rethinking-the-architecture-of-financial-compliance/?utm_source=rss&utm_medium=rss&utm_campaign=how-reg42-is-rethinking-the-architecture-of-financial-compliance",
-      "summary": "The complexity of compliance continues to increase each year, and fractured systems are only making it tougher. Avner Yoffe and Eitan Ezra are building a new compliance architecture that standardises compliance blueprints and the workflows they require. With o",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-363478",
-      "title": "When EDD kicks in: seven red flags compliance must catch",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/when-edd-kicks-in-seven-red-flags-compliance-must-catch/?utm_source=rss&utm_medium=rss&utm_campaign=when-edd-kicks-in-seven-red-flags-compliance-must-catch",
-      "summary": "Standard customer due diligence gives financial institutions a baseline view of who they are dealing with, but it is not always enough. According to identity verification and compliance specialist Identomat, some relationships carry enough exposure to money la",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-433702",
-      "title": "Starling and PayPlan team up on AI debt advice referrals",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/starling-and-payplan-team-up-on-ai-debt-advice-referrals/?utm_source=rss&utm_medium=rss&utm_campaign=starling-and-payplan-team-up-on-ai-debt-advice-referrals",
-      "summary": "Starling Bank, the UK digital bank, has joined forces with debt advice specialist PayPlan to roll out what it calls an industry-first AI service. The service picks up when customers may be under financial pressure and points them towards free, FCA-regulated he",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-45178",
-      "title": "FINRA’s 2027 oversight report raises the bar on AI controls",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/finras-2027-oversight-report-raises-the-bar-on-ai-controls/?utm_source=rss&utm_medium=rss&utm_campaign=finras-2027-oversight-report-raises-the-bar-on-ai-controls",
-      "summary": "FINRA published its 2027 Annual Regulatory Oversight Report on 7 December 2026. The release date was a deliberate choice: compliance teams receive it just as they are finalising plans for the year ahead. According to Theta Lake, the regulator wants firms to tr",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-609471",
-      "title": "Selective Insurance taps Elysian AI for claims audits",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/selective-insurance-taps-elysian-ai-for-claims-audits/?utm_source=rss&utm_medium=rss&utm_campaign=selective-insurance-taps-elysian-ai-for-claims-audits",
-      "summary": "Elysian, a New York-based company that provides AI software and claims services, has agreed a strategic engagement with Selective Insurance. Under the deal, the insurer will expand its use of artificial intelligence in claims quality assurance through Elysian&",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-396909",
-      "title": "HUB International unveils national small business offering",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/hub-international-unveils-national-small-business-offering/?utm_source=rss&utm_medium=rss&utm_campaign=hub-international-unveils-national-small-business-offering",
-      "summary": "HUB International, the global insurance brokerage and financial services group, has rolled out HUB Small Business. The national initiative is aimed at US small business owners who want to choose how they buy cover. The new offering puts several of HUB&#8217;s ",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-429242",
-      "title": "Aurionpro lands $7m Southeast Asian bank deal",
-      "category": "Firma & Banka",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/aurionpro-lands-7m-southeast-asian-bank-deal/?utm_source=rss&utm_medium=rss&utm_campaign=aurionpro-lands-7m-southeast-asian-bank-deal",
-      "summary": "Aurionpro Solutions, a banking technology firm with a global footprint, has signed a deal worth about $7m with a major regional lender in Southeast Asia. The bank will roll out Aurionpro&#8217;s iCashpro transaction banking platform. The agreement runs for fiv",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Firma & Banka"
-      ],
-      "tags": [
-        "Global",
-        "Firma & Banka"
-      ]
-    },
-    {
-      "id": "rss-global-947307",
-      "title": "MNT-Halan unveils Egypt’s first charitable microfinance fund",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/mnt-halan-unveils-egypts-first-charitable-microfinance-fund/?utm_source=rss&utm_medium=rss&utm_campaign=mnt-halan-unveils-egypts-first-charitable-microfinance-fund",
-      "summary": "MNT-Halan, an Egyptian FinTech, has set up a new fund that can cancel some or all of what microfinance borrowers owe when serious illness, a death in the family or a disaster hits their income. The company calls it the country&#8217;s first multi-issuance char",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-734494",
-      "title": "FSB Outlines Global Strategy for Regulatory and Supervisory Modernization",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/introductory-remarks-by-michelle-w-bowman-at-the-financial-stability-board-virtu-7492774a",
-      "summary": "Discover how the Financial Stability Board is driving regulatory and supervisory modernization. Learn about the 8 principles for global financial stability. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-319462",
-      "title": "How cAntifraud is Revolutionizing Risk Management for Modern Prop Firms and Brokers",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/pavel-demin-on-fraud-prevention-for-brokers-and-prop-firms-d8392947",
-      "summary": "Discover how fraud detection tools from cAntifraud protect brokers and prop firms. Learn from Pavel Demin about tackling trading abuse. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-321541",
-      "title": "PhotonPay Launches Virtual Travel Card to Streamline Cross-Border Payments for OTAs",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/pitch-photonpay-launches-virtual-travel-card-for-otas-d96936ac",
-      "summary": "Discover how PhotonPay's new Travel Card simplifies cross-border supplier payments for OTAs with zero fees and automated reconciliation. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-233970",
-      "title": "ChoiceOne Bank Expands Michigan Presence with New Strategic Branch in Troy",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/choiceone-bank-expands-into-oakland-county-with-new-troy-branch-4fb843bb",
-      "summary": "ChoiceOne Bank expansion reaches Troy, Michigan. Discover how the new Oakland County branch offers personalized business and personal banking. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-209546",
-      "title": "Checker Rebrands as the Network for Frontier Finance Following $6B in Processing Volume",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/checker-becomes-the-network-for-frontier-finance-with-bitso-blockchain-com-light-a16cfab1",
-      "summary": "Checker rebrands as the frontier finance network after processing $6B. Learn how Bitso and Lightspark use Checker for stablecoin payments and AI intelligence.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-274830",
-      "title": "Bloomic and Lettuce Partner to Launch AI-Powered Fertility Financing for Patients",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/bloomic-launches-bloomic-financing-for-fertility-clinics-powered-by-lettuce-ea34b679",
-      "summary": "Discover how fertility financing from Bloomic and Lettuce allows patients to get instant loan approvals up to $50k directly in-app. Read more here.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-514176",
-      "title": "Monarch Debuts Goldi: The AI Financial Assistant Unlocking $450 in Annual Household Savings",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/monarch-launches-goldi-an-ai-financial-assistant-that-finds-money-you-212eabd2",
-      "summary": "Monarch launches Goldi, an AI financial assistant helping households save a median of $450/year. Discover how AI automates your wealth management. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-404437",
-      "title": "PatientFi and Prospyr Partner to Embed Patient Financing Directly into AI-Driven Medical Practice Workflows",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/patientfi-and-prospyr-team-up-to-help-more-aesthetic-patients-say-yes-with-finan-8a6873ff",
-      "summary": "Discover how patient financing options from PatientFi are now integrated into Prospyr's AI platform to boost treatment conversion by 44%. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "item-1",
-      "title": "Straddle Stealth Moddan Çıktı: $4 Milyar Hacim ve Sıfır Dolandırıcılık",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/15/straddle-exits-stealth-with-4bn-in-volume-and-zero-fraud/",
-      "summary": "Ödeme altyapısı girişimi Straddle, 4 milyar dolarlık işlem hacmiyle stealth moddan çıktı. Platform, yapay zekâ ajanları için MCP sunucusu, CLI ve tek günlük sandbox entegrasyonu sunuyor.",
-      "highlights": [
-        "Yetkisiz iade oranlarını Nacha eşiklerinin 8 kat altında tutan risk motoru",
-        "CEO Keith Raphael: \"AI ajanları da insanlar kadar para hareket ettirecek\"",
-        "Kart dışı çoklu raylarda (multi-rail) ertesi gün takas ve anlık defter kaydı"
-      ],
-      "tags": [
-        "Çoklu Ray",
-        "AI Ajanları",
-        "Risk Motoru"
       ]
     }
   ]
