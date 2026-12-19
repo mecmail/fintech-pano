@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
+    {
+      "id": "rss-global-447580",
+      "title": "Over $5bn was raised across 18 FinTech deals this week",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week/?utm_source=rss&utm_medium=rss&utm_campaign=over-5bn-was-raised-across-18-fintech-deals-this-week",
+      "summary": "It was a mammoth week for the FinTech sector, with over $5bn raised as the final full week before many businesses close doors until 2027. A total of $5.1bn was raised across 18 FinTech deals this week, with two major deals accounting for the majority of fundin",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-292894",
+      "title": "Tether AI Research Launches QVAC Grid: High-Performance Open-Source AI Inference Engine",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai-tether-i-7b782f85",
+      "summary": "Tether AI Research launches QVAC Grid, an open-source inference engine outperforming vLLM on NVIDIA H100 GPUs. Learn how to optimize your AI infrastructure.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-798001",
+      "title": "Emburse AI Index: Employee-Expensed AI Spending Surges 250% as 2027 Budgets Loom",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/emburse-employee-expensed-ai-spending-rises-250-raising-new-questions-for-2027-c-eb563850",
+      "summary": "Discover how employee-expensed AI spending rose 250% in 2026. Learn why Emburse projects a 44% rise in 2027 corporate AI budgets and how to manage costs.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-272718",
+      "title": "Okta Appoints DigitalOcean CEO Padmanabhan Srinivasan to Board of Directors",
+      "category": "Röportaj & Özet",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/okta-names-paddy-srinivasan-to-board-of-directors-e249c8b1",
+      "summary": "Discover how Okta's identity management solutions evolve with the appointment of DigitalOcean CEO Padmanabhan Srinivasan to its board. Read more here.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Röportaj & Özet"
+      ],
+      "tags": [
+        "Global",
+        "Röportaj & Özet"
+      ]
+    },
+    {
+      "id": "rss-global-952447",
+      "title": "Lendmark Financial Services Expands Southeast Footprint with New Branch Openings",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/lendmark-financial-services-continues-to-expand-across-the-southeast-opening-new-1a7a3295",
+      "summary": "Lendmark Financial Services expands personal lending solutions with new branches in LA and FL. Discover how these local offices support auto and retail financing.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-703717",
+      "title": "Coinbase Alerts Customers Following Security Incident at Identity Provider AU10TIX",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/coinbase-flags-au10tix-incident-ulys-aacc26f5",
+      "summary": "Learn about the Coinbase security incident involving identity provider AU10TIX. Discover how this third-party breach impacts crypto users and vendor security.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-903960",
+      "title": "Stripe Acquires AI Infrastructure Platform OpenRouter in Massive $7.5 Billion Deal",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/openrouter-s-7-5-billion-deal-backs-multi-model-ai-bet-wsi-news-11175931",
+      "summary": "Stripe acquires AI platform OpenRouter for $7.5B, marking a massive valuation jump. Discover how this deal reshapes the AI infrastructure landscape. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-48473",
+      "title": "Apella Wealth Expands Philadelphia Footprint with Acquisition of $254M Alliger Financial",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/apella-wealth-welcomes-the-addition-of-alliger-financial-843dd6bd",
+      "summary": "Apella Wealth completes wealth management acquisition of Alliger Financial, adding $254M AUM and expanding its Philadelphia presence. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-12419",
+      "title": "Glia Appoints CX Pioneer Paul Jarman to Board as Banking AI Revenue Surpasses $100M",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-18",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/customer-experience-pioneer-paul-jarman-joins-glia-board-as-growth-in-banking-ai-4ca7f891",
+      "summary": "Glia's Banking AI platform hits $100M ARR and appoints CX pioneer Paul Jarman to its board. See how Glia is replacing legacy CCaaS with vertical AI. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
     {
       "id": "rss-tr-963615",
       "title": "Visa ve İst-Pay Uluslararası Para Transferini Banka Hesaplarına ve Dijital Cüzdanlara Genişletti",
@@ -640,168 +802,6 @@
       "source": "FF News",
       "url": "https://ffnews.com/news/better-and-b-singh-capital-sign-agreement-for-sale-of-birmingham-bank-pra-approv-1d0b29b9",
       "summary": "Better Home & Finance announces the Birmingham Bank sale to B Singh Capital. Discover how this strategic exit from the UK market fuels Better's US AI mortgage growth.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-426344",
-      "title": "The CFO as AI Economics Architect: IDC Report Redefines Finance Leadership in the Age of Agents",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/futurescape-2027-the-cfo-becomes-an-ai-economics-architect-c2835576",
-      "summary": "Discover how the AI economics architect role is redefining the CFO. Learn about agent cost accounting and IDC's FutureScape 2027 predictions. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-131731",
-      "title": "Alkami Appoints Nathaniel Harley as President to Spearhead Agentic AI Transformation",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-commu-0657928c",
-      "summary": "Alkami launches its agentic AI business strategy and names Nathaniel Harley as President. See how Alkami is transforming into an AI-first fintech leader.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-541083",
-      "title": "Honey Badger Acquires Fior Data to Bolster UK Identity and Fraud Intelligence",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-9eab3aaa",
-      "summary": "Honey Badger acquires Fior Data to enhance its risk and identity intelligence platform with 300M+ UK records. See how this improves fraud and age checks.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-617955",
-      "title": "Joiin Unveils Q4 AI Updates and Quick Start Forecasting for Financial Reporting",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/joiin-unwrapped-q4-quick-start-ai-custom-layouts-and-more-joiin-0c5dabbc",
-      "summary": "Discover how Quick Start forecasting and Joiin AI are transforming financial reporting. Automate 3-way forecasts and consolidate data instantly. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-40030",
-      "title": "TEIZA to Power Malaysia-Tajikistan Digital Trade Corridor via Four Strategic Blockchain Agreements",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/teiza-signs-four-mous-in-tajikistan-to-build-the-sovereign-blockchain-infrastruc-96f8b509",
-      "summary": "TEIZA launches blockchain infrastructure for the Malaysia-Tajikistan Digital Trade Corridor. Discover how sovereign networks enable secure trade and finance.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-81251",
-      "title": "Is Consumer Duty the Industry’s Worst-Kept Secret? MorganAsh Poll Reveals Critical Awareness Gap",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/firms-charities-and-the-regulator-should-do-more-to-explain-consumer-duty-morgan-6f24c7fb",
-      "summary": "New MorganAsh poll shows 78% of pros want better Consumer Duty communication. Learn how firms can bridge the awareness gap and protect vulnerable customers.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-458053",
-      "title": "Infinite Integrates Socure RiskOS to Automate Stablecoin Compliance and Fraud Prevention",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/infinite-integrates-socure-riskos-to-enhance-identity-verification-and-risk-deci-60cc69a8",
-      "summary": "Infinite integrates Socure RiskOS for automated stablecoin compliance and fraud prevention. See how AI-native risk decisioning scales global payments. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-750988",
-      "title": "Silvergate Capital Plans Strategic Spin-Off and $150M Investment from BC Partners",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/silvergate-capital-corporation-announces-plan-to-separate-silvergate-group-throu-1abb3bd1",
-      "summary": "Silvergate Capital Corporation announces a $150M investment from BC Partners and a strategic spin-off of Silvergate Group. Learn how this restructuring works.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-714849",
-      "title": "SoftBank Unveils 'AI INNOVENDOR' Brand to Drive Global Telecom AI Infrastructure",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-15",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/softbank-unveils-ai-innovendor-ahead-of-mwc27-7b477683",
-      "summary": "SoftBank launches AI INNOVENDOR to provide global telecom carriers with AI infrastructure and LLMs. See how SoftBank is scaling AI solutions at MWC27.",
       "highlights": [
         "Kaynak: FF News",
         "Kategori: AI ve Fintech"
