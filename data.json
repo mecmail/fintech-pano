@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
+    {
+      "id": "rss-global-381161",
+      "title": "500 Global Appoints Daif Alrajhi as Partner to Scale Saudi Arabia and MENA Investment Strategy",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-20",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/500-global-promotes-daif-alrajhi-to-partner-faa7ea60",
+      "summary": "500 Global promotes Daif Alrajhi to Partner to lead its Saudi Arabia investment strategy. Learn how the VC firm is scaling its MENA presence and funds. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
     {
       "id": "rss-global-447580",
       "title": "Over $5bn was raised across 18 FinTech deals this week",
@@ -791,24 +809,6 @@
       "tags": [
         "Global",
         "Firma & Banka"
-      ]
-    },
-    {
-      "id": "rss-global-755728",
-      "title": "Better Home & Finance to Sell Birmingham Bank in Strategic Shift to US AI Mortgage Market",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-16",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/better-and-b-singh-capital-sign-agreement-for-sale-of-birmingham-bank-pra-approv-1d0b29b9",
-      "summary": "Better Home & Finance announces the Birmingham Bank sale to B Singh Capital. Discover how this strategic exit from the UK market fuels Better's US AI mortgage growth.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
       ]
     }
   ]
