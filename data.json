@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "items": [
+    {
+      "id": "rss-global-985076",
+      "title": "AI-Driven Cyberattacks Force Banks to Scale Defense Spending",
+      "category": "Ödeme Sistemleri",
+      "region": "Global",
+      "date": "2026-12-25",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/banks-face-ai-assisted-hacking-wave-ulys-a63166b0",
+      "summary": "Discover how AI-driven cyberattacks are forcing banks to increase security spending. Learn how Ulys and vendors like CrowdStrike are defending payment systems.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "Global",
+        "Ödeme Sistemleri"
+      ]
+    },
     {
       "id": "rss-global-224352",
       "title": "French FinTech funding surged 3.4x YoY in Q3 driven by investors prioritising larger deals",
@@ -791,24 +809,6 @@
       "tags": [
         "Global",
         "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-834742",
-      "title": "Barclays Reports 2026 Tracker Mortgage Surge as Borrowers Navigate Volatility",
-      "category": "Sektör Kaynakları",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/return-of-the-tracker-mortgage-in-2026-as-homeowners-adapted-to-volatility-barcl-28b55d77",
-      "summary": "Tracker mortgage completions tripled to 12.7% at Barclays as UK homeowners navigated rate volatility. Discover the full 2027 remortgage and housing trends.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Sektör Kaynakları"
-      ],
-      "tags": [
-        "Global",
-        "Sektör Kaynakları"
       ]
     }
   ]
