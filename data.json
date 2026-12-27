@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "items": [
+    {
+      "id": "rss-tr-235202",
+      "title": "TEB Özel Bankacılık’a World Finance’tan Varlık Yönetimi Ödülü",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-25",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/teb-ozel-bankacilika-world-financetan-varlik-yonetimi-odulu/",
+      "summary": "TEB, World Finance tarafından düzenlenen 2026 Bankacılık Ödülleri kapsamında “Türkiye’deki En İyi Varlık Yönetimi Hizmeti” ödülünün sahibi oldu. TEB Özel Bankacılık, uluslararası finans yayını World Finance dergisinin her yıl düzenlediği ... The post TEB Özel ",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-886377",
+      "title": "Garanti BBVA ve Girişimcilik Vakfı’ndan Kadın Teknoloji Girişimcilerine Özel Program",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-25",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/garanti-bbva-ve-girisimcilik-vakfindan-kadin-teknoloji-girisimcilerine-ozel-program/",
+      "summary": "Garanti BBVA ve Girişimcilik Vakfı, 18–35 yaş arasındaki kadın teknoloji girişimcilerini desteklemek amacıyla YNG Women Tech programını hayata geçirdi. Yaklaşık 20 yıldır kadın girişimciliğine yönelik çalışmalar yürüten Garanti BBVA, Girişimcilik ... The post ",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
     {
       "id": "rss-global-985076",
       "title": "AI-Driven Cyberattacks Force Banks to Scale Defense Spending",
@@ -71,6 +107,24 @@
       "tags": [
         "Global",
         "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-tr-102183",
+      "title": "N Kolay’da Hisse Senedi İşlemlerine Sıfır Komisyon",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-24",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/n-kolayda-hisse-senedi-islemlerine-sifir-komisyon/",
+      "summary": "Aktif Bank’ın dijital bankacılık uygulaması N Kolay, ilk kez hisse senedi hesabı açacak müşterilerine yönelik sıfır komisyon kampanyası başlattı. Aktif Bank, dijital bankacılık uygulaması N Kolay üzerinden sunduğu yatırım hizmetleri ... The post N Kolay’da His",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
       ]
     },
     {
@@ -748,60 +802,6 @@
       "source": "FF News",
       "url": "https://ffnews.com/news/uk-businesses-end-2026-more-confident-than-in-january-bad33c28",
       "summary": "The Lloyds Business Barometer shows UK business confidence rising to 46%. Discover why 53% of firms plan to hire more staff in 2027 despite cost pressures.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-418336",
-      "title": "Persia International Bank Plc Files for Administration; FSCS to Protect Eligible Deposits",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/bank-of-england-statement-persia-international-bank-plc-51977613",
-      "summary": "Persia International Bank Plc enters administration in London. Learn how the FSCS protects deposits up to £120k and what the Bank of England says. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-464961",
-      "title": "Sesame Empowers Paraplanners with New Forum to Shape Future Adviser Support",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/sesame-launches-forum-to-give-administrators-and-paraplanners-a-voice-in-how-the-a8981d99",
-      "summary": "Sesame launches the Adviser Support Professionals Forum to give paraplanners a voice. Learn how this new initiative improves network tools and training.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-133108",
-      "title": "SPP Demands Flexibility and Member Choice in New UK Guided Retirement Framework",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/spp-calls-for-member-choice-and-flexibility-in-guided-retirement-f-e9086c28",
-      "summary": "The SPP calls for a flexible Guided Retirement framework to improve pension outcomes while protecting member choice. Read how they plan to simplify retirement.",
       "highlights": [
         "Kaynak: FF News",
         "Kategori: Fintech Teknolojileri"
