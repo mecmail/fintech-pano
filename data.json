@@ -1,6 +1,204 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "items": [
+    {
+      "id": "rss-tr-844970",
+      "title": "MehirApp 7,5 Milyon Dolar Değerlemeyle Yeni Yatırım Aldı",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-28",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/mehirapp-75-milyon-dolar-degerlemeyle-yeni-yatirim-aldi/",
+      "summary": "MehirApp, GATE Group Yönetim Kurulu Başkanı Mustafa Cihat Durmuş’tan 7,5 milyon dolar değerleme üzerinden köprü yatırım aldı. İstanbul Medeniyet Teknopark’ta faaliyet gösteren MehirApp’in Ocak 2025’te gerçekleştirilen ilk yatırım turunda 5,8 ... The post Mehir",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-tr-524591",
+      "title": "Mastercard Lighthouse Türkiye’nin üçüncü dönemine seçilen 6 girişim belli oldu",
+      "category": "Fintech Teknolojileri",
+      "region": "TR",
+      "date": "2026-12-28",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/mastercard-lighthouse-turkiyenin-ucuncu-donemine-secilen-6-girisim-belli-oldu/",
+      "summary": "Mastercard&#8217;ın hayata geçirdiği Mastercard Lighthouse Türkiye Girişim Hızlandırma Programı&#8217;nın üçüncü dönemine katılacak girişimler belli oldu. Mastercard&#8217;ın Türkiye&#8217;deki finansal hizmetler ve teknoloji ekosistemini güçlendirmek, yenilik",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "TR",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-tr-97733",
+      "title": "TOM Bank, yoluna Hadi Katılım Bankası olarak devam ediyor",
+      "category": "Ödeme Sistemleri",
+      "region": "TR",
+      "date": "2026-12-28",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/tom-bank-yoluna-hadi-katilim-bankasi-olarak-devam-ediyor/",
+      "summary": "Nisan 2024’ten bu yana TOM Bank adıyla faaliyet gösteren dijital banka, Hadi Katılım Bankası adıyla marka kimliğini yeniledi. Kısa sürede 4,2 milyon müşteriye ulaşan Hadi Katılım Bankası, yeni marka kimliğiyle ... The post TOM Bank, yoluna Hadi Katılım Bankası",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "TR",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-global-432795",
+      "title": "Inflation Fears Drive 66% of Older Americans to Prioritize Wealth Protection over Growth",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/goldco-and-money-com-survey-finds-two-in-three-savers-over-45-are-more-focused-o-6eeeec31",
+      "summary": "Discover why wealth protection strategies are now the top priority for 66% of older Americans facing inflation. Learn how gold and diversification help. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-321482",
+      "title": "Santa Clara Family Health Plan Appoints Chris Turner as CEO to Lead County Integration",
+      "category": "Röportaj & Özet",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/christine-turner-appointed-chief-executive-officer-of-santa-clara-family-health--33d7e04d",
+      "summary": "Chris Turner appointed CEO of Santa Clara Family Health Plan. Learn how the former COO will lead SCFHP through its integration with Santa Clara County. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Röportaj & Özet"
+      ],
+      "tags": [
+        "Global",
+        "Röportaj & Özet"
+      ]
+    },
+    {
+      "id": "rss-global-810894",
+      "title": "Bank Hapoalim Accelerates Efficiency Plan with AI-Driven Voluntary Retirement Strategy",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/ai-and-technology-help-bank-hapoalim-accelerate-its-efficiency-plan-exceeding-it-b286f86d",
+      "summary": "Bank Hapoalim accelerates its AI-driven efficiency plan, targeting NIS 700M in savings through voluntary retirements. See how AI is transforming Israeli banking.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-536436",
+      "title": "Coinbase Deposit Bug Exploited: How Exchange Security Breaches Drive Fintech Infrastructure Demand",
+      "category": "Ödeme Sistemleri",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/coinbase-hacked-via-deposit-bug-ulys-b4b57c67",
+      "summary": "Learn how the Coinbase deposit bug exploit is driving demand for institutional-grade security. Discover how Ulys is tracking the impact on fintech infrastructure.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Ödeme Sistemleri"
+      ],
+      "tags": [
+        "Global",
+        "Ödeme Sistemleri"
+      ]
+    },
+    {
+      "id": "rss-global-948875",
+      "title": "CaixaBank Partners with Mifundo to Launch Spain's First Cross-Border Credit Assessment for International Clients",
+      "category": "Firma & Banka",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/caixabank-first-in-spain-to-assess-foreign-credit-history-partners-477b148b",
+      "summary": "CaixaBank uses Mifundo's cross-border credit data to assess international clients in Spain. Learn how this partnership simplifies mortgages for expats. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "Global",
+        "Firma & Banka"
+      ]
+    },
+    {
+      "id": "rss-global-674205",
+      "title": "Thales and Cybersecurity Giants Prepare for Multibillion-Dollar Quantum Encryption Wave",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/thales-eyes-quantum-encryption-boom-ulys-3da2d85b",
+      "summary": "Discover how quantum-safe encryption is driving a multibillion-dollar spending wave for Thales and IBM. Learn why businesses are upgrading security now.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-471069",
+      "title": "The Hashgraph Group CEO Stefan Deiss Unveils 2027 Predictions for AI, Tokenization, and Quantum Security",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/the-hashgraph-group-ceo-stefan-deiss-insights-on-blockchain-ai-tokenization-quan-1afb1a3c",
+      "summary": "Discover The Hashgraph Group's 2027 predictions for agentic payments, $500B stablecoin growth, and quantum security. Read Stefan Deiss's full industry analysis.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-747951",
+      "title": "Bank of Cyprus Cyberattack Triggers Renewed Focus on Financial Cybersecurity Resilience",
+      "category": "Firma & Banka",
+      "region": "Global",
+      "date": "2026-12-28",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/bank-of-cyprus-hit-by-cyberattack-ulys-cb4cdb1a",
+      "summary": "Bank of Cyprus cyberattack forces suspension of web banking. Discover how lenders are prioritizing financial cybersecurity resilience and security spending.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "Global",
+        "Firma & Banka"
+      ]
+    },
     {
       "id": "rss-tr-235202",
       "title": "TEB Özel Bankacılık’a World Finance’tan Varlık Yönetimi Ödülü",
@@ -606,204 +804,6 @@
       "summary": "PensionBee, which polled 1,000 UK adults on their retirement savings plans, has found that the turn of the year does little to shift pension behaviour, with 56% of respondents no more or less inclined to deal with their pension in January than in any other mon",
       "highlights": [
         "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-412958",
-      "title": "Can a shared playbook end the compliance review loop?",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/can-a-shared-playbook-end-the-compliance-review-loop/?utm_source=rss&utm_medium=rss&utm_campaign=can-a-shared-playbook-end-the-compliance-review-loop",
-      "summary": "Financial marketing teams are losing time to standards they often discover only when a draft comes back covered in comments. According to Luthor AI, the remedy is a shared compliance playbook, agreed before anyone starts writing. Marketing leaders often sum up",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-985683",
-      "title": "Amazon bets on AI agents talking shop with Instinct",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/amazon-bets-on-ai-agents-talking-shop-with-instinct/?utm_source=rss&utm_medium=rss&utm_campaign=amazon-bets-on-ai-agents-talking-shop-with-instinct",
-      "summary": "Instinct, a personal AI assistant built for day-to-day life, has joined forces with Amazon to surface suggestions from the retailer&#8217;s Alexa for Shopping tool inside its own chats. The integration is live now. When someone asks Instinct for help with a pu",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-335427",
-      "title": "AI agents start spending as Checkout.com powers Twin",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/ai-agents-start-spending-as-checkout-com-powers-twin/?utm_source=rss&utm_medium=rss&utm_campaign=ai-agents-start-spending-as-checkout-com-powers-twin",
-      "summary": "Checkout.com, a global FinTech company, has teamed up with Twin, a European personal AI assistant, to let consumers make purchases through an AI agent without handing over their real card details. Under the partnership, Checkout.com supplies both the payment p",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
-      ]
-    },
-    {
-      "id": "rss-global-52137",
-      "title": "Why deal leaks are now a conflict of interest risk",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/why-deal-leaks-are-now-a-conflict-of-interest-risk/?utm_source=rss&utm_medium=rss&utm_campaign=why-deal-leaks-are-now-a-conflict-of-interest-risk",
-      "summary": "When confidential deal details reach the press, the damage is not limited to a broken promise of secrecy. A leak can also set an adviser&#8217;s interests against those of the client it is paid to protect. According to StarCompliance, that tension sits at the ",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-71988",
-      "title": "Slow pricing is costing Texas auto insurers market share",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/slow-pricing-is-costing-texas-auto-insurers-market-share/?utm_source=rss&utm_medium=rss&utm_campaign=slow-pricing-is-costing-texas-auto-insurers-market-share",
-      "summary": "Texas private passenger auto insurance is consolidating around two carriers, and pricing execution may be the reason. Analysis from InsurTech company Akur8 suggests that Progressive and State Farm have pulled clear of the field by adjusting rates with greater ",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-855300",
-      "title": "Experian and Mitek target the age assurance compliance gap",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/experian-and-mitek-target-the-age-assurance-compliance-gap/?utm_source=rss&utm_medium=rss&utm_campaign=experian-and-mitek-target-the-age-assurance-compliance-gap",
-      "summary": "Experian, a data and technology group operating worldwide, has teamed up with Mitek Systems, a Nasdaq-listed specialist in identity verification and fraud prevention, to give businesses a new way of confirming that customers are old enough to use their service",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-990142",
-      "title": "ACTICO and STACKIT tackle financial cloud dependency risk",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/23/actico-and-stackit-tackle-financial-cloud-dependency-risk/?utm_source=rss&utm_medium=rss&utm_campaign=actico-and-stackit-tackle-financial-cloud-dependency-risk",
-      "summary": "ACTICO has expanded its alliance with Schwarz Digits, the IT and digital arm of Schwarz Group, giving clients the choice of running selected products on a sovereign European cloud. The agreement covers ACTICO clients working in three areas: asset administratio",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-283763",
-      "title": "21Shares Appoints Andres Valencia to Board of Directors to Drive ETP Growth",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/21-shares-ag-the-company-announcement-regarding-changes-to-the-board-of-director-e6c2b5cb",
-      "summary": "21Shares appoints ETP and ETF expert Andres Valencia to its Board of Directors. Discover how his JPMorgan experience will drive digital asset growth. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-102349",
-      "title": "PensionBee Research Reveals January Failing to Spark Retirement Savings Action",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/january-is-failing-to-inspire-a-pension-fresh-start-989dddc9",
-      "summary": "New PensionBee research shows 56% of UK adults ignore retirement savings in January due to cost of living. Learn why pension engagement is stalling. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-487485",
-      "title": "The Cumberland Appoints Richard Pike to Board to Drive 'Kinder Banking' Strategy",
-      "category": "Firma & Banka",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/the-cumberland-appoints-richard-pike-as-non-executive-director-599d0b4b",
-      "summary": "The Cumberland Building Society appoints Richard Pike to its board. Discover how this 'kinder banking' leader will drive strategy and governance. Read more.",
-      "highlights": [
-        "Kaynak: FF News",
-        "Kategori: Firma & Banka"
-      ],
-      "tags": [
-        "Global",
-        "Firma & Banka"
-      ]
-    },
-    {
-      "id": "rss-global-941563",
-      "title": "UK Business Confidence Hits 46% as Lloyds Barometer Signals Growth for 2027",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-23",
-      "source": "FF News",
-      "url": "https://ffnews.com/news/uk-businesses-end-2026-more-confident-than-in-january-bad33c28",
-      "summary": "The Lloyds Business Barometer shows UK business confidence rising to 46%. Discover why 53% of firms plan to hire more staff in 2027 despite cost pressures.",
-      "highlights": [
-        "Kaynak: FF News",
         "Kategori: Fintech Teknolojileri"
       ],
       "tags": [
