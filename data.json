@@ -1,6 +1,204 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "items": [
+    {
+      "id": "rss-tr-768918",
+      "title": "Hesap’ın Genel Müdürü Lütfi Kalaycı oldu",
+      "category": "AI ve Fintech",
+      "region": "TR",
+      "date": "2026-12-30",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/hesapin-genel-muduru-lutfi-kalayci-oldu/",
+      "summary": "Hesap’ın Genel Müdürlük görevine, şirketin kuruluşundan itibaren büyüme stratejilerinin şekillenmesinde önemli rol üstlenen Lütfi Kalaycı atandı. Yapay zekâ destekli finansal teknoloji platformu Hesap, kuruluşundan bu yana yakaladığı güçlü büyüme ivmesini ... ",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "TR",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-tr-825839",
+      "title": "Akbank Yapay Zeka Destekli Seyahat Asistanı’nı Juzdan’da Kullanıma Sundu",
+      "category": "AI ve Fintech",
+      "region": "TR",
+      "date": "2026-12-30",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/akbank-yapay-zeka-destekli-seyahat-asistanini-juzdanda-kullanima-sundu/",
+      "summary": "Akbank, Wings müşterilerinin seyahatlerini uçtan uca planlayabilmesi için Vista tarafından geliştirilen yapay zeka destekli Seyahat Asistanı’nı Juzdan’a entegre etti. Akbank, dijital ödeme platformu Juzdan’ın hizmet kapsamını yapay zeka destekli Seyahat ... Th",
+      "highlights": [
+        "Kaynak: Fintechtime",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "TR",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-205195",
+      "title": "OneVest challenges standalone financial planning tools",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FinTech Global",
+      "url": "https://fintech.global/2026/12/30/onevest-challenges-standalone-financial-planning-tools/?utm_source=rss&utm_medium=rss&utm_campaign=onevest-challenges-standalone-financial-planning-tools",
+      "summary": "OneVest, an AI-native wealth platform, has released a financial planning engine that comes as part of its OneVest Core package, with no additional charge for firms. Called OneVest Financial Planning, the product was developed internally rather than sourced fro",
+      "highlights": [
+        "Kaynak: FinTech Global",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-77513",
+      "title": "Corgi Appoints Jessica Caris as Chief Communications Officer to Drive AI Financial Infrastructure Growth",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart--1d0ba4cd",
+      "summary": "Corgi hires Jessica Caris as CCO to scale its AI-native financial infrastructure. Discover how Corgi is transforming insurance and banking with AI. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-78799",
+      "title": "Bybit Doubles US Securities Lineup with 1,425 New Stocks and ETFs",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/bybit-stocks-adds-1-425-u-s-stocks-and-etfs-expanding-access-across-sectors-and--65ec9f96",
+      "summary": "Bybit Stocks adds 1,425 U.S. securities, doubling its lineup to 2,432 tickers. Trade real stocks and ETFs with zero commission using USDC. See how now.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-564822",
+      "title": "RBI Financial Stability Report 2026: Indian Economy Shows Resilience Amid AI and Cyber Risks",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/rbi-financial-stability-report-2026-indian-economy-shows-resilience-b327d211",
+      "summary": "The RBI Financial Stability Report 2026 confirms Indian bank resilience amid AI and cyber risks. See how strong capital buffers protect the economy. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-222708",
+      "title": "Global AI Sentiment Plummets: New YouGov Study Reveals Growing Public Negativity",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/what-impact-do-americans-and-europeans-think-that-ai-will-have-0b319566",
+      "summary": "New YouGov study shows public sentiment toward AI is turning negative in the US and UK. Discover how AI impacts jobs, healthcare, and daily life. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-351861",
+      "title": "DWF Labs Deepens Commitment to TON Ecosystem with Multi-Million Dollar Infrastructure Investment",
+      "category": "Fintech Teknolojileri",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/backing-the-telegram-native-blockchain-with-a-10-million-commitment-dwf-labs-1292f160",
+      "summary": "Discover how DWF Labs is scaling The Open Network (TON) with a $10M commitment, institutional liquidity, and validator nodes. Read more on TON's growth.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Fintech Teknolojileri"
+      ],
+      "tags": [
+        "Global",
+        "Fintech Teknolojileri"
+      ]
+    },
+    {
+      "id": "rss-global-948141",
+      "title": "UK Businesses Eye 2027 Growth Surge with AI and Productivity Investments",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/nearly-three-quarters-of-uk-businesses-expect-higher-profits-in-2027-bfbb349f",
+      "summary": "Discover why 73% of UK businesses expect profit growth in 2027. Learn how AI investment and productivity are driving the UK business growth outlook. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-908454",
+      "title": "HKMA Joint Task Force Unveils Critical AI Cyber Risk Framework for Hong Kong Financial Sector",
+      "category": "AI ve Fintech",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/hong-kong-monetary-authority-joint-task-force-on-a-i-driven-cyber-risks-releases-c025a1ce",
+      "summary": "HKMA releases new AI-driven cyber risks publications to protect Hong Kong's financial sector. Learn how the Joint Task Force is uplifting cyber resilience.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: AI ve Fintech"
+      ],
+      "tags": [
+        "Global",
+        "AI ve Fintech"
+      ]
+    },
+    {
+      "id": "rss-global-940719",
+      "title": "RBI Updates Digital Banking Channel Guidelines for All Indian Financial Institutions",
+      "category": "Firma & Banka",
+      "region": "Global",
+      "date": "2026-12-30",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/rbi-updates-digital-banking-channel-guidelines-for-all-indian-b3675a52",
+      "summary": "Discover the new RBI Digital Banking Channels Authorisation updates. Learn how the Reserve Bank of India is consolidating digital guidelines for 2026. Read more.",
+      "highlights": [
+        "Kaynak: FF News",
+        "Kategori: Firma & Banka"
+      ],
+      "tags": [
+        "Global",
+        "Firma & Banka"
+      ]
+    },
     {
       "id": "rss-global-321510",
       "title": "QNB Group bets on Avaloq to unify Qatar wealth operations",
@@ -611,204 +809,6 @@
       "tags": [
         "TR",
         "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-22571",
-      "title": "QNB Türkiye ve FMO’dan 52 Milyon Dolarlık Doğa Tahvili",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-24",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/qnb-turkiye-ve-fmodan-52-milyon-dolarlik-doga-tahvili/",
-      "summary": "QNB Türkiye, Hollanda Kalkınma Bankası (FMO) ile 52 milyon dolar tutarında, 5 yıl vadeli Doğa Tahvili (Nature Bond) ihracını tamamladı. QNB Türkiye, sürdürülebilir finansman araçlarına Doğa Tahvili’ni ekledi. Hollanda Kalkınma ... The post QNB Türkiye ve FMO’d",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-226946",
-      "title": "Garanti BBVA Leasing ve IFC 100 Milyon Euroluk Kredi Anlaşması İmzaladı",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-24",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/garanti-bbva-leasing-ve-ifc-100-milyon-euroluk-kredi-anlasmasi-imzaladi/",
-      "summary": "Garanti BBVA Leasing, Uluslararası Finans Kurumu (IFC) ile 100 milyon euroluk kredi anlaşması imzaladı. Garanti BBVA Leasing, Dünya Bankası Grubu üyesi Uluslararası Finans Kurumu (IFC) ile toplamda 250 milyon euroya ... The post Garanti BBVA Leasing ve IFC 100",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-tr-248631",
-      "title": "2027 günlük yemek bedelinin 421 TL olması bekleniyor",
-      "category": "Ödeme Sistemleri",
-      "region": "TR",
-      "date": "2026-12-24",
-      "source": "Fintechtime",
-      "url": "https://fintechtime.com/2026/12/2027-gunluk-yemek-bedelinin-421-tl-olmasi-bekleniyor/",
-      "summary": "Aralık ayı geldiğinde iş dünyasının gündemindeki başlıklardan biri de günlük yemek bedeli oluyor. Çalışanına yardımı yapan işverenler, yeni yıl bütçesini bu tutara göre şekillendiriyor. Çalışanlar ise yemek kartlarına yüklenecek tutarın ... The post 2027 günlü",
-      "highlights": [
-        "Kaynak: Fintechtime",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "TR",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-783130",
-      "title": "Californian companies completed a fifth of all deals in Q1 – Q3 to dominate US WealthTech market",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/californian-companies-completed-a-fifth-of-all-deals-in-q1-q3-to-dominate-us-wealthtech-market/?utm_source=rss&utm_medium=rss&utm_campaign=californian-companies-completed-a-fifth-of-all-deals-in-q1-q3-to-dominate-us-wealthtech-market",
-      "summary": "Key US WealthTech investment stats in Q1 &#8211; Q3 2026: US WealthTech deal activity rose 18% YoY Californian companies secured 20% of WealthTech deals to dominate the US market Vestwell, a WealthTech platform modernising how Americans save across retirement,",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-726086",
-      "title": "Converge bets $25m that discipline beats growth in cyber",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/converge-bets-25m-that-discipline-beats-growth-in-cyber/?utm_source=rss&utm_medium=rss&utm_campaign=converge-bets-25m-that-discipline-beats-growth-in-cyber",
-      "summary": "Converge, a cyber risk management and underwriting specialist, has closed a $25m Series B round to fund its push towards profitability. QBE Ventures and Forgepoint Capital both backed the raise, joined by other venture and insurance investors that were not nam",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-299600",
-      "title": "FinCEN whistleblower payouts raise stakes for violators",
-      "category": "Sektör Kaynakları",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/fincen-whistleblower-payouts-raise-stakes-for-violators/?utm_source=rss&utm_medium=rss&utm_campaign=fincen-whistleblower-payouts-raise-stakes-for-violators",
-      "summary": "The Financial Crimes Enforcement Network (FinCEN), part of the US Department of the Treasury, has finalised the rule it needs to start paying people who report fraud, sanctions breaches and other forms of illicit finance. Under the final rule, an individual co",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Sektör Kaynakları"
-      ],
-      "tags": [
-        "Global",
-        "Sektör Kaynakları"
-      ]
-    },
-    {
-      "id": "rss-global-49519",
-      "title": "Capital One and Cars.com deal pulls lending into car search",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/capital-one-and-cars-com-deal-pulls-lending-into-car-search/?utm_source=rss&utm_medium=rss&utm_campaign=capital-one-and-cars-com-deal-pulls-lending-into-car-search",
-      "summary": "Capital One has agreed to buy Cars.com, an online marketplace for vehicle sales, in a deal valuing the target&#8217;s equity at about $993m. Cars.com shareholders will receive $17.00 in cash for each share they hold. Both companies have signed a definitive agr",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-83525",
-      "title": "Chubb bets $1.2bn on Central American insurance",
-      "category": "Fintech Teknolojileri",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/chubb-bets-1-2bn-on-central-american-insurance/?utm_source=rss&utm_medium=rss&utm_campaign=chubb-bets-1-2bn-on-central-american-insurance",
-      "summary": "Chubb has agreed to buy ASSA Compañía Tenedora, the Panama-based insurer known as ASSA Seguros, in a cash deal worth around $1.2bn. The seller is Grupo ASSA, which is parting with its insurance arm but keeping the rest of its investment portfolio and will carr",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Fintech Teknolojileri"
-      ],
-      "tags": [
-        "Global",
-        "Fintech Teknolojileri"
-      ]
-    },
-    {
-      "id": "rss-global-875826",
-      "title": "AiPrise takes aim at compliance silos slowing payments",
-      "category": "Ödeme Sistemleri",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/aiprise-takes-aim-at-compliance-silos-slowing-payments/?utm_source=rss&utm_medium=rss&utm_campaign=aiprise-takes-aim-at-compliance-silos-slowing-payments",
-      "summary": "AiPrise has introduced a tool that allows two companies involved in the same transaction to exchange verified customer information securely. Called AiPrise Token Sharing, the product opens up the evidence behind a verification instead of simply reporting wheth",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Ödeme Sistemleri"
-      ],
-      "tags": [
-        "Global",
-        "Ödeme Sistemleri"
-      ]
-    },
-    {
-      "id": "rss-global-720512",
-      "title": "Ireland’s AML shake-up puts unregulated firms on notice",
-      "category": "Firma & Banka",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/irelands-aml-shake-up-puts-unregulated-firms-on-notice/?utm_source=rss&utm_medium=rss&utm_campaign=irelands-aml-shake-up-puts-unregulated-firms-on-notice",
-      "summary": "The Central Bank of Ireland (CBI) has thrown its weight behind draft anti-money laundering (AML) legislation that could bring previously unregulated businesses within its reach. According to FinTech Finance, in technical observations on the General Scheme of t",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: Firma & Banka"
-      ],
-      "tags": [
-        "Global",
-        "Firma & Banka"
-      ]
-    },
-    {
-      "id": "rss-global-697045",
-      "title": "Why is AI advancing faster in some areas of compliance?",
-      "category": "AI ve Fintech",
-      "region": "Global",
-      "date": "2026-12-24",
-      "source": "FinTech Global",
-      "url": "https://fintech.global/2026/12/24/why-is-ai-advancing-faster-in-some-areas-of-compliance/?utm_source=rss&utm_medium=rss&utm_campaign=why-is-ai-advancing-faster-in-some-areas-of-compliance",
-      "summary": "AI is becoming an increasingly important part of compliance, but its adoption is far from uniform. Financial crime, cybersecurity and compliance management are emerging as the leading areas for deployment, while other functions are struggling to reach the same",
-      "highlights": [
-        "Kaynak: FinTech Global",
-        "Kategori: AI ve Fintech"
-      ],
-      "tags": [
-        "Global",
-        "AI ve Fintech"
       ]
     }
   ]
